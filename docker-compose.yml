@@ -1,0 +1,22 @@
+# Levanta todo el sistema con un solo comando:  docker compose up --build
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: riesgo-api
+    ports:
+      - "8001:8000"   # en tu computadora: http://127.0.0.1:8001
+
+  agente:
+    build:
+      context: .
+      dockerfile: Dockerfile.agente
+    container_name: riesgo-agente
+    environment:
+      - API_URL=http://api:8000/predict
+    ports:
+      - "7860:7860"   # en tu computadora: http://127.0.0.1:7860
+    depends_on:
+      api:
+        condition: service_healthy   # espera a que la API esté lista

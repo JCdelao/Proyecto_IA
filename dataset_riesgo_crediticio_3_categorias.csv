@@ -1,0 +1,1201 @@
+﻿id_cliente,edad,ingreso_mensual_HNL,antiguedad_laboral_anios,monto_prestamo_HNL,plazo_meses,tasa_interes_anual_pct,historial_crediticio,creditos_activos,pagos_atrasados_12m,relacion_deuda_ingreso,tiene_hipoteca,tipo_empleo,estado_civil,nivel_educativo,riesgo_crediticio
+CL0001,25.0,36750.18,4.3,87334.96,36.0,30.77,Sin historial,2.0,2.0,0.14,No,Público,Soltero,Universitaria,0
+CL0002,55.0,16101.08,9.3,97869.04,36.0,26.47,Bueno,5.0,1.0,0.471,No,Independiente,Divorciado,Secundaria,0
+CL0003,50.0,22593.69,4.0,107077.8,24.0,18.09,Bueno,1.0,1.0,0.269,Sí,Independiente,Divorciado,Posgrado,0
+CL0004,40.0,5500.0,1.6,55600.77,36.0,28.2,Regular,2.0,1.0,0.484,No,Permanente,Casado,Posgrado,1
+CL0005,40.0,9794.09,8.1,37251.4,60.0,37.46,Sin historial,1.0,0.0,0.27,No,Permanente,Divorciado,Secundaria,0
+CL0006,59.0,15739.8,,189141.75,24.0,15.18,Regular,2.0,1.0,0.796,No,Independiente,,Secundaria,2
+CL0007,24.0,10258.41,7.3,164117.99,6.0,23.92,Sin historial,2.0,0.0,1.2,Sí,Temporal,Casado,Primaria,2
+CL0008,52.0,27403.99,3.7,213759.4,12.0,24.85,Bueno,2.0,0.0,1.2,Sí,Permanente,Casado,Universitaria,1
+CL0009,30.0,55494.49,3.0,260595.66,36.0,16.34,Regular,1.0,2.0,0.391,No,Público,Unión libre,Secundaria,0
+CL0010,25.0,9685.53,,81362.33,24.0,25.82,Malo,1.0,,0.487,No,Permanente,Soltero,Posgrado,2
+CL0011,44.0,11671.69,3.3,170120.36,60.0,27.76,Regular,3.0,1.0,0.502,Sí,Permanente,Soltero,Posgrado,1
+CL0012,64.0,21057.72,2.6,241401.55,36.0,16.09,Bueno,1.0,0.0,0.496,No,Público,Divorciado,,0
+CL0013,54.0,44875.17,5.1,162371.44,36.0,16.02,,5.0,1.0,0.383,No,Temporal,Soltero,,0
+CL0014,55.0,9444.81,2.7,100067.71,48.0,34.27,Bueno,1.0,0.0,0.504,No,Independiente,Soltero,Secundaria,0
+CL0015,53.0,,3.7,201323.35,18.0,20.1,Bueno,1.0,,1.11,No,Permanente,Divorciado,Secundaria,2
+CL0016,56.0,50374.5,,364398.86,48.0,28.39,Malo,1.0,0.0,0.287,No,Permanente,Divorciado,Secundaria,1
+CL0017,44.0,7458.12,3.7,28061.7,6.0,28.3,Sin historial,,0.0,1.2,No,Independiente,Divorciado,Universitaria,2
+CL0018,26.0,9144.77,2.6,161842.23,36.0,33.82,Sin historial,3.0,0.0,0.546,No,Permanente,Soltero,Secundaria,1
+CL0019,58.0,14655.08,6.9,70589.02,60.0,31.24,Malo,0.0,0.0,0.266,No,Independiente,Divorciado,Universitaria,1
+CL0020,41.0,13893.86,3.1,70634.8,48.0,33.85,Bueno,2.0,1.0,0.273,No,Permanente,Casado,Secundaria,0
+CL0021,43.0,28924.86,6.3,125225.06,48.0,,,2.0,1.0,0.336,No,Permanente,Soltero,Universitaria,0
+CL0022,37.0,,5.8,235028.42,24.0,23.69,Bueno,3.0,0.0,0.717,No,Permanente,Divorciado,Universitaria,0
+CL0023,29.0,6969.49,5.9,63413.39,,22.23,Regular,2.0,0.0,0.302,No,Permanente,Casado,Universitaria,0
+CL0024,62.0,24563.13,,147204.75,36.0,21.85,Bueno,4.0,3.0,0.463,No,Permanente,Unión libre,Secundaria,1
+CL0025,56.0,13465.41,3.9,119448.61,36.0,22.88,Malo,3.0,3.0,0.384,No,,Soltero,,2
+CL0026,,37289.68,5.0,476425.99,12.0,15.36,Regular,1.0,1.0,1.2,Sí,Temporal,Soltero,Secundaria,2
+CL0027,39.0,13099.81,4.0,85243.2,18.0,23.02,Malo,3.0,1.0,0.751,Sí,,Divorciado,Secundaria,2
+CL0028,58.0,13034.93,3.1,216952.49,36.0,22.13,Bueno,4.0,1.0,0.731,No,Temporal,Unión libre,Posgrado,1
+CL0029,45.0,24913.08,1.8,171938.61,12.0,12.9,Bueno,1.0,1.0,1.2,No,Permanente,Divorciado,Secundaria,2
+CL0030,40.0,28145.3,3.8,145535.53,36.0,19.15,Bueno,2.0,0.0,0.394,No,Permanente,Soltero,Secundaria,0
+CL0031,41.0,23670.4,1.0,408860.84,48.0,31.55,Bueno,1.0,1.0,0.577,No,Público,Divorciado,Universitaria,1
+CL0032,31.0,7320.6,0.5,109581.84,60.0,27.03,Regular,2.0,0.0,0.683,Sí,Independiente,Divorciado,Secundaria,1
+CL0033,25.0,24870.68,1.4,186286.42,12.0,32.96,Bueno,0.0,1.0,,No,Independiente,Divorciado,Universitaria,2
+CL0034,45.0,10474.06,5.8,161959.44,60.0,26.11,Regular,2.0,1.0,0.759,Sí,Permanente,Soltero,Secundaria,1
+CL0035,60.0,21055.73,4.4,216895.66,12.0,34.21,,1.0,2.0,1.2,No,Permanente,Soltero,Primaria,2
+CL0036,23.0,8454.65,5.9,63816.04,,32.7,Bueno,2.0,0.0,0.329,No,Independiente,Unión libre,Universitaria,0
+CL0037,59.0,23647.28,2.1,364967.05,48.0,,Regular,0.0,1.0,0.56,No,Temporal,Soltero,Secundaria,1
+CL0038,58.0,11871.51,7.4,166612.38,12.0,37.4,Bueno,2.0,0.0,,No,Independiente,Soltero,Posgrado,2
+CL0039,33.0,9136.9,1.1,61820.24,6.0,12.38,Bueno,1.0,1.0,1.2,Sí,Público,Divorciado,Secundaria,2
+CL0040,49.0,27395.31,1.5,320712.96,6.0,27.52,Bueno,2.0,,1.2,Sí,Permanente,Unión libre,Secundaria,2
+CL0041,28.0,21129.61,7.3,167140.36,36.0,32.61,Bueno,1.0,0.0,0.65,No,,Divorciado,Secundaria,0
+CL0042,55.0,13198.24,4.2,26618.63,48.0,20.63,Regular,0.0,0.0,0.222,Sí,Temporal,Divorciado,Secundaria,0
+CL0043,52.0,41096.34,5.9,500000.0,12.0,27.56,Bueno,1.0,0.0,1.193,No,Permanente,Soltero,Universitaria,1
+CL0044,36.0,14518.33,4.4,156711.8,12.0,21.42,Bueno,4.0,0.0,1.2,Sí,Permanente,Divorciado,Secundaria,1
+CL0045,24.0,18829.6,2.4,217951.14,36.0,13.58,Regular,1.0,2.0,0.587,No,Independiente,Soltero,Universitaria,2
+CL0046,64.0,21448.89,1.3,248769.86,18.0,12.22,Regular,2.0,0.0,1.2,Sí,Permanente,Casado,Universitaria,2
+CL0047,,13157.01,0.6,142230.74,36.0,14.47,Regular,0.0,1.0,0.383,No,,Casado,Secundaria,1
+CL0048,61.0,23972.22,11.2,159193.89,60.0,14.56,Bueno,2.0,1.0,0.354,No,Independiente,Soltero,Universitaria,0
+CL0049,51.0,13795.91,0.8,242052.25,48.0,27.88,Sin historial,1.0,0.0,0.485,No,Temporal,Unión libre,Secundaria,1
+CL0050,56.0,14751.87,9.1,176236.09,48.0,25.67,Bueno,1.0,2.0,0.421,No,Temporal,Soltero,Universitaria,1
+CL0051,55.0,39143.1,4.0,498477.27,,23.84,,1.0,1.0,0.593,Sí,Independiente,Divorciado,Secundaria,0
+CL0052,29.0,10437.95,4.5,96829.56,48.0,29.99,,0.0,0.0,0.308,No,Temporal,Divorciado,Universitaria,0
+CL0053,,5500.0,4.3,36331.8,12.0,12.44,Regular,1.0,0.0,1.2,Sí,Público,Unión libre,Secundaria,2
+CL0054,42.0,44870.75,5.4,135939.69,12.0,19.05,Regular,1.0,2.0,0.699,No,Permanente,,Primaria,1
+CL0055,43.0,75181.19,2.0,500000.0,36.0,32.21,Malo,2.0,1.0,0.32,Sí,Público,Unión libre,Secundaria,1
+CL0056,22.0,14803.63,0.4,71317.36,12.0,35.66,Bueno,5.0,0.0,0.886,No,Permanente,Unión libre,Secundaria,1
+CL0057,45.0,6375.8,2.4,,48.0,23.4,Malo,1.0,0.0,0.47,No,Permanente,Casado,Universitaria,1
+CL0058,27.0,15595.85,5.1,250532.7,36.0,14.12,Regular,4.0,0.0,1.023,No,,Casado,Secundaria,2
+CL0059,54.0,15805.34,1.5,108172.98,60.0,32.77,Bueno,1.0,3.0,0.321,No,,Casado,Posgrado,1
+CL0060,51.0,16665.03,,122090.04,24.0,35.01,Bueno,0.0,1.0,0.64,Sí,Permanente,Divorciado,Secundaria,1
+CL0061,62.0,10028.26,3.4,127617.95,24.0,,Bueno,1.0,0.0,0.951,No,Permanente,Soltero,Secundaria,1
+CL0062,54.0,25445.26,1.4,111662.53,36.0,18.33,,1.0,0.0,0.274,No,Independiente,Unión libre,Secundaria,0
+CL0063,37.0,24686.33,4.2,,18.0,13.14,Bueno,1.0,2.0,1.2,No,Temporal,Casado,Secundaria,2
+CL0064,64.0,8132.33,5.1,63607.41,36.0,27.37,Bueno,3.0,0.0,0.584,No,Permanente,Unión libre,Universitaria,0
+CL0065,39.0,27175.86,5.3,98354.63,36.0,35.66,Regular,2.0,1.0,0.34,No,Temporal,Soltero,Primaria,1
+CL0066,,57211.07,7.3,274323.88,60.0,,Regular,2.0,0.0,0.162,No,Permanente,Divorciado,Universitaria,0
+CL0067,61.0,20335.11,1.0,344150.12,36.0,20.25,Bueno,1.0,1.0,0.899,No,Público,Casado,Primaria,1
+CL0068,37.0,15367.3,7.3,91495.5,12.0,28.72,Malo,1.0,1.0,1.106,No,Permanente,Divorciado,Secundaria,2
+CL0069,24.0,17110.1,7.7,215523.97,24.0,33.63,,2.0,0.0,0.535,No,Temporal,Soltero,Secundaria,1
+CL0070,42.0,25949.75,1.3,116738.68,,24.37,Malo,0.0,0.0,0.322,No,Temporal,Unión libre,Universitaria,1
+CL0071,56.0,7141.35,1.6,36461.07,12.0,33.31,Bueno,0.0,1.0,0.708,No,Temporal,Unión libre,Secundaria,2
+CL0072,29.0,20250.62,6.1,325383.14,24.0,,,1.0,0.0,0.86,No,Público,Divorciado,Posgrado,0
+CL0073,41.0,14924.67,2.7,65198.89,18.0,21.06,Regular,0.0,0.0,0.536,Sí,Permanente,Soltero,,0
+CL0074,26.0,51114.82,8.5,117564.57,12.0,27.16,Bueno,,,0.297,No,Independiente,Unión libre,Primaria,0
+CL0075,51.0,16810.03,10.1,168431.98,36.0,24.08,Regular,0.0,1.0,0.628,No,Temporal,Soltero,Universitaria,1
+CL0076,42.0,46298.47,1.4,500000.0,12.0,37.4,Bueno,0.0,0.0,1.2,Sí,Independiente,Casado,Universitaria,1
+CL0077,35.0,10081.61,1.9,72747.45,36.0,25.43,Regular,4.0,1.0,0.443,No,Permanente,Soltero,Universitaria,1
+CL0078,31.0,25553.22,4.0,103505.78,12.0,22.01,Malo,5.0,1.0,0.712,No,Permanente,Soltero,Secundaria,2
+CL0079,46.0,22052.83,0.4,390681.17,36.0,22.27,Malo,1.0,1.0,0.761,Sí,Permanente,Divorciado,Universitaria,2
+CL0080,51.0,11470.69,0.7,147143.92,12.0,26.25,Sin historial,1.0,0.0,1.2,No,Permanente,Unión libre,Secundaria,2
+CL0081,,20396.0,1.8,318402.98,48.0,21.23,Sin historial,,0.0,0.772,No,Público,Divorciado,Posgrado,1
+CL0082,40.0,36040.96,12.3,500000.0,6.0,30.8,Bueno,0.0,1.0,1.2,No,Independiente,,Secundaria,2
+CL0083,28.0,15482.11,4.4,203928.44,36.0,21.9,Bueno,1.0,2.0,0.642,Sí,Permanente,Unión libre,Universitaria,1
+CL0084,58.0,7295.02,2.2,59476.48,24.0,21.99,Malo,0.0,0.0,,No,Temporal,Soltero,Secundaria,2
+CL0085,49.0,18322.16,1.6,131726.07,18.0,28.04,Sin historial,1.0,0.0,0.76,Sí,Independiente,Divorciado,Universitaria,1
+CL0086,52.0,11262.04,1.3,151714.74,24.0,13.58,Sin historial,5.0,2.0,1.2,No,Permanente,Soltero,Universitaria,2
+CL0087,25.0,15324.97,2.3,206387.63,48.0,29.04,Regular,3.0,0.0,0.679,Sí,,Soltero,Universitaria,1
+CL0088,35.0,17688.19,2.2,304403.39,60.0,25.13,Bueno,5.0,1.0,0.77,No,Independiente,Unión libre,Secundaria,1
+CL0089,55.0,7240.3,3.1,80356.88,24.0,23.78,Sin historial,2.0,0.0,1.174,Sí,Permanente,Unión libre,Secundaria,2
+CL0090,58.0,7607.68,5.2,51077.49,12.0,30.7,Sin historial,2.0,0.0,,Sí,,Soltero,Universitaria,2
+CL0091,40.0,24116.77,3.5,237127.2,36.0,31.71,Regular,3.0,0.0,0.664,No,Permanente,Unión libre,Universitaria,1
+CL0092,57.0,13877.59,6.4,164025.08,36.0,34.0,Malo,2.0,2.0,0.748,No,,Unión libre,Universitaria,2
+CL0093,58.0,5500.0,3.0,48552.22,18.0,21.74,Regular,1.0,0.0,0.643,No,Independiente,Casado,Secundaria,1
+CL0094,38.0,28486.63,10.6,417560.73,48.0,20.5,Sin historial,1.0,1.0,0.569,No,Independiente,Unión libre,Secundaria,1
+CL0095,61.0,21489.71,6.3,243990.11,36.0,30.57,Bueno,2.0,0.0,0.523,No,Público,Unión libre,Secundaria,0
+CL0096,33.0,12492.64,4.4,26871.31,36.0,27.13,Malo,1.0,0.0,0.245,Sí,Permanente,Casado,Universitaria,1
+CL0097,31.0,8966.67,5.2,99686.4,24.0,28.43,Bueno,1.0,2.0,0.724,No,Independiente,Soltero,Secundaria,2
+CL0098,51.0,29296.41,2.4,355589.88,24.0,26.44,Bueno,0.0,0.0,0.954,No,Público,Casado,Secundaria,1
+CL0099,49.0,22419.11,3.1,373147.7,12.0,32.09,Bueno,2.0,1.0,1.2,No,Independiente,Divorciado,Universitaria,2
+CL0100,27.0,68593.79,3.0,500000.0,48.0,16.94,Bueno,1.0,1.0,0.231,No,Público,Casado,Secundaria,0
+CL0101,58.0,23309.81,2.0,260871.33,12.0,26.45,Bueno,,0.0,0.957,No,Público,Unión libre,Universitaria,1
+CL0102,29.0,22897.04,1.1,219810.65,48.0,16.11,Sin historial,1.0,0.0,0.536,No,Independiente,Casado,Secundaria,0
+CL0103,57.0,16877.15,5.4,177319.82,48.0,22.59,Regular,0.0,0.0,0.559,Sí,Público,Unión libre,Secundaria,0
+CL0104,21.0,,7.0,89202.47,36.0,29.26,Malo,4.0,,0.416,No,Independiente,Unión libre,Secundaria,1
+CL0105,56.0,26090.4,4.9,426748.64,6.0,24.82,Bueno,1.0,1.0,1.2,,Temporal,Casado,Secundaria,2
+CL0106,56.0,36826.57,3.5,500000.0,18.0,21.87,Bueno,1.0,1.0,0.961,No,Público,Unión libre,Universitaria,1
+CL0107,56.0,13888.25,13.6,149561.92,24.0,35.01,Regular,0.0,0.0,1.116,No,Independiente,,Secundaria,2
+CL0108,50.0,14560.27,2.2,158778.12,36.0,32.09,Regular,3.0,0.0,0.529,No,Permanente,Divorciado,Secundaria,1
+CL0109,42.0,14214.52,4.5,41519.14,60.0,25.68,Regular,2.0,0.0,0.175,Sí,Permanente,Divorciado,Secundaria,0
+CL0110,52.0,28580.13,7.7,330592.31,24.0,36.7,Malo,1.0,0.0,1.068,No,Permanente,Soltero,Universitaria,2
+CL0111,33.0,42177.07,1.4,373959.98,48.0,23.03,Malo,1.0,,0.371,No,Independiente,Divorciado,Universitaria,2
+CL0112,56.0,14373.82,5.7,191814.29,12.0,32.49,Regular,2.0,2.0,1.091,No,,Unión libre,Primaria,2
+CL0113,46.0,14645.68,11.0,40334.18,24.0,16.37,Sin historial,4.0,1.0,0.197,No,Permanente,Casado,Secundaria,0
+CL0114,41.0,21988.36,3.7,294076.79,12.0,19.43,Regular,1.0,0.0,1.2,,Temporal,Casado,Secundaria,2
+CL0115,43.0,16161.02,4.2,106505.99,36.0,20.79,Regular,0.0,2.0,0.331,Sí,Permanente,Soltero,Universitaria,1
+CL0116,46.0,31230.66,2.2,388112.32,12.0,14.75,Bueno,0.0,0.0,1.2,Sí,Público,Divorciado,Primaria,1
+CL0117,22.0,5500.0,5.2,66187.09,18.0,25.05,Bueno,0.0,1.0,1.2,No,Temporal,Divorciado,Secundaria,2
+CL0118,27.0,11740.95,2.0,,48.0,17.0,Bueno,2.0,2.0,,No,Permanente,Soltero,Universitaria,0
+CL0119,32.0,12030.46,3.5,108842.43,36.0,28.49,Regular,5.0,1.0,0.36,No,Permanente,Unión libre,Secundaria,1
+CL0120,26.0,5500.0,1.0,84535.73,6.0,16.94,,5.0,1.0,1.2,Sí,Independiente,Unión libre,Universitaria,2
+CL0121,40.0,10889.18,0.2,127288.7,6.0,15.21,Bueno,3.0,0.0,,Sí,Independiente,Soltero,Secundaria,2
+CL0122,51.0,11183.45,2.6,34666.6,36.0,37.2,Regular,0.0,0.0,0.324,Sí,Temporal,Unión libre,Universitaria,1
+CL0123,50.0,,2.5,150499.2,24.0,29.11,Bueno,5.0,1.0,0.826,No,Permanente,Divorciado,Primaria,1
+CL0124,42.0,34120.62,2.8,238446.61,12.0,36.35,Bueno,1.0,,1.196,Sí,Público,Casado,Primaria,2
+CL0125,59.0,16167.25,6.1,198312.84,36.0,24.74,Sin historial,1.0,0.0,0.629,Sí,Independiente,Unión libre,,1
+CL0126,46.0,10494.2,7.2,124178.11,18.0,12.87,Bueno,2.0,0.0,0.992,No,Independiente,Divorciado,Secundaria,1
+CL0127,24.0,17929.47,4.6,38841.86,36.0,26.93,Bueno,0.0,1.0,0.222,No,Temporal,Casado,Universitaria,0
+CL0128,55.0,32944.23,5.8,386209.43,24.0,26.52,Regular,3.0,1.0,0.947,No,Público,Soltero,Secundaria,2
+CL0129,46.0,10815.64,2.0,148797.19,12.0,12.39,Bueno,5.0,0.0,1.2,Sí,Independiente,Casado,Secundaria,2
+CL0130,49.0,11211.66,1.6,160323.16,12.0,34.39,Regular,3.0,1.0,1.2,No,Permanente,Soltero,Universitaria,2
+CL0131,46.0,25152.89,5.3,74040.36,18.0,28.12,Sin historial,3.0,0.0,0.418,No,Público,Casado,Secundaria,0
+CL0132,45.0,16377.79,1.4,112327.64,6.0,31.36,Regular,1.0,1.0,1.2,No,Público,Unión libre,Universitaria,2
+CL0133,25.0,26413.82,1.3,230866.74,24.0,24.84,Regular,0.0,3.0,0.643,Sí,Independiente,Soltero,Universitaria,2
+CL0134,46.0,18361.66,18.2,89537.83,60.0,28.08,Bueno,3.0,0.0,0.327,Sí,Independiente,Unión libre,Primaria,0
+CL0135,56.0,27212.75,3.9,237614.71,48.0,18.69,Regular,2.0,1.0,0.254,No,Permanente,Divorciado,Universitaria,0
+CL0136,34.0,10469.62,2.5,32854.43,24.0,37.32,Bueno,4.0,2.0,0.425,Sí,Temporal,Casado,Universitaria,1
+CL0137,48.0,18377.45,2.3,70045.22,36.0,22.42,Bueno,0.0,1.0,0.298,No,Permanente,Divorciado,Universitaria,0
+CL0138,22.0,16475.78,,209227.84,36.0,16.22,Malo,1.0,0.0,0.581,No,Temporal,Casado,Primaria,2
+CL0139,,,4.5,58777.94,48.0,13.45,Bueno,1.0,0.0,0.25,Sí,Permanente,Unión libre,Secundaria,0
+CL0140,40.0,7829.18,,104773.95,18.0,28.54,Regular,2.0,1.0,1.2,Sí,Permanente,Soltero,Universitaria,2
+CL0141,65.0,,7.0,74715.3,18.0,37.57,Bueno,3.0,0.0,0.402,Sí,,Casado,Universitaria,0
+CL0142,30.0,15252.55,5.4,,24.0,35.29,Malo,4.0,2.0,0.717,No,Permanente,Divorciado,Secundaria,2
+CL0143,33.0,10543.57,2.9,87123.4,6.0,30.25,Bueno,,2.0,1.2,Sí,Independiente,Unión libre,Secundaria,2
+CL0144,39.0,17546.81,0.5,258842.51,24.0,37.76,Bueno,1.0,0.0,0.879,No,Permanente,Unión libre,Universitaria,1
+CL0145,65.0,34404.28,3.9,500000.0,48.0,30.79,Malo,0.0,1.0,0.525,No,Permanente,Unión libre,Universitaria,2
+CL0146,59.0,5500.0,3.6,,60.0,,Bueno,1.0,1.0,0.469,No,Permanente,Soltero,Universitaria,0
+CL0147,22.0,8122.35,0.4,97171.12,12.0,27.63,Sin historial,1.0,0.0,1.2,No,Permanente,Divorciado,Universitaria,2
+CL0148,31.0,11136.0,5.0,62815.75,24.0,14.07,Bueno,2.0,1.0,0.351,No,Temporal,Casado,Secundaria,0
+CL0149,57.0,41322.99,1.4,466392.31,24.0,17.76,Regular,1.0,1.0,0.487,No,Permanente,Soltero,Universitaria,0
+CL0150,23.0,21610.81,7.3,71320.75,24.0,22.86,Sin historial,1.0,1.0,0.385,No,Independiente,Divorciado,Primaria,0
+CL0151,,28213.35,3.5,252612.98,36.0,17.25,Regular,2.0,2.0,0.688,No,Temporal,Soltero,Primaria,2
+CL0152,33.0,9881.68,,48653.86,6.0,36.79,Regular,,0.0,1.2,No,Permanente,Divorciado,Primaria,2
+CL0153,62.0,9994.41,4.3,161250.8,48.0,37.89,Bueno,1.0,2.0,0.653,No,Permanente,Casado,Universitaria,1
+CL0154,34.0,23666.68,4.1,215802.56,60.0,21.64,Regular,1.0,1.0,0.485,Sí,Permanente,Soltero,Secundaria,1
+CL0155,40.0,19102.55,4.0,218769.66,36.0,30.44,Sin historial,2.0,0.0,0.528,No,Permanente,Soltero,Secundaria,0
+CL0156,50.0,25017.54,6.7,194288.96,36.0,22.6,Regular,3.0,1.0,0.518,Sí,Permanente,Unión libre,Secundaria,1
+CL0157,26.0,16685.69,4.5,110456.87,36.0,15.63,Sin historial,3.0,0.0,0.393,No,Independiente,Unión libre,Secundaria,0
+CL0158,46.0,21558.06,2.1,113109.03,,20.76,Regular,1.0,1.0,0.256,Sí,Independiente,Soltero,Secundaria,0
+CL0159,43.0,20180.89,3.0,334799.86,12.0,18.07,Regular,2.0,2.0,1.2,,Público,Casado,Primaria,2
+CL0160,56.0,28375.97,9.0,419721.81,36.0,20.53,Bueno,4.0,0.0,0.78,No,Independiente,Soltero,Secundaria,0
+CL0161,65.0,28836.02,1.9,119155.58,6.0,17.59,Regular,1.0,0.0,1.2,No,Temporal,Unión libre,Secundaria,2
+CL0162,50.0,7590.07,4.9,105863.25,48.0,14.92,Malo,1.0,2.0,0.458,No,Permanente,Divorciado,Universitaria,2
+CL0163,39.0,5500.0,6.8,47830.71,24.0,17.65,Regular,5.0,0.0,0.627,No,Permanente,Casado,Universitaria,1
+CL0164,39.0,32095.98,5.2,72098.69,24.0,35.55,Bueno,0.0,,0.319,No,Independiente,Divorciado,Universitaria,0
+CL0165,39.0,35552.82,3.9,371664.81,24.0,,Regular,2.0,0.0,0.593,No,Permanente,Casado,Secundaria,0
+CL0166,57.0,10553.19,4.4,43064.86,,20.44,Regular,3.0,1.0,0.105,No,Permanente,Soltero,Secundaria,0
+CL0167,35.0,6651.63,5.5,35645.75,12.0,25.74,Sin historial,0.0,1.0,0.706,No,Público,Casado,Secundaria,1
+CL0168,28.0,19535.63,1.9,256632.84,12.0,21.22,Bueno,2.0,,1.2,Sí,Permanente,Divorciado,Posgrado,1
+CL0169,36.0,30868.36,3.7,188737.57,12.0,25.46,Bueno,1.0,1.0,1.087,No,Permanente,Divorciado,Secundaria,1
+CL0170,22.0,49722.01,13.6,500000.0,36.0,13.13,Bueno,3.0,1.0,0.563,No,Público,Unión libre,Secundaria,0
+CL0171,25.0,24575.12,5.0,307550.65,60.0,28.86,Bueno,4.0,1.0,0.552,No,Permanente,Casado,Posgrado,0
+CL0172,25.0,15079.35,4.0,230963.4,18.0,26.65,Sin historial,3.0,2.0,1.2,Sí,Permanente,Divorciado,Posgrado,2
+CL0173,55.0,11319.75,2.8,134060.17,60.0,29.71,,0.0,1.0,0.385,Sí,Permanente,Unión libre,,0
+CL0174,53.0,18616.88,1.9,296038.06,18.0,,Regular,3.0,0.0,1.092,Sí,Permanente,Divorciado,Universitaria,2
+CL0175,52.0,15692.38,4.5,122195.85,36.0,23.39,Bueno,4.0,0.0,0.301,No,Público,Unión libre,Secundaria,0
+CL0176,41.0,10585.48,4.7,114177.63,6.0,21.1,Bueno,2.0,0.0,1.2,No,Independiente,Unión libre,Secundaria,2
+CL0177,53.0,57087.57,3.5,500000.0,24.0,17.89,Sin historial,2.0,3.0,0.444,No,Temporal,Divorciado,Secundaria,1
+CL0178,28.0,49383.35,17.1,500000.0,36.0,25.0,Regular,0.0,1.0,0.39,Sí,Permanente,Divorciado,Posgrado,0
+CL0179,61.0,34556.56,2.1,160295.67,36.0,12.68,Bueno,3.0,0.0,0.417,No,Permanente,Unión libre,,0
+CL0180,43.0,11148.48,1.7,125408.94,18.0,20.53,Bueno,0.0,0.0,1.079,No,Independiente,Soltero,Universitaria,1
+CL0181,63.0,,2.8,416605.69,48.0,29.62,Sin historial,1.0,3.0,0.458,No,Permanente,Casado,Primaria,1
+CL0182,27.0,26299.9,3.6,208316.15,60.0,14.83,Sin historial,4.0,0.0,0.298,,Permanente,Unión libre,Universitaria,0
+CL0183,43.0,23598.21,1.9,374770.36,24.0,13.64,Bueno,4.0,1.0,1.142,Sí,Independiente,,Universitaria,2
+CL0184,52.0,36784.87,4.4,293110.54,36.0,28.96,Regular,5.0,1.0,0.681,No,Público,Casado,Universitaria,1
+CL0185,43.0,26238.42,4.7,125234.41,48.0,22.34,Bueno,1.0,0.0,0.256,No,Público,Soltero,Universitaria,0
+CL0186,41.0,27792.84,5.9,315303.48,18.0,32.85,Regular,0.0,3.0,0.598,Sí,Independiente,Divorciado,Universitaria,2
+CL0187,28.0,26260.59,2.5,,48.0,36.37,Bueno,1.0,0.0,0.368,No,,Divorciado,Universitaria,0
+CL0188,38.0,22313.82,8.5,50050.83,18.0,36.88,Malo,0.0,2.0,0.391,No,Independiente,Soltero,Secundaria,2
+CL0189,31.0,6936.41,5.6,21623.69,48.0,23.07,Sin historial,3.0,1.0,0.243,No,Público,Casado,Posgrado,0
+CL0190,34.0,19370.71,2.1,99263.94,12.0,18.87,Bueno,2.0,0.0,0.826,Sí,Permanente,Casado,Secundaria,0
+CL0191,51.0,13624.44,1.9,194955.92,18.0,27.82,Bueno,1.0,2.0,1.2,Sí,Permanente,Divorciado,Secundaria,2
+CL0192,49.0,9150.95,3.0,148910.04,36.0,28.33,Bueno,0.0,0.0,0.864,No,Permanente,Divorciado,Secundaria,1
+CL0193,48.0,,4.7,,36.0,28.18,Bueno,1.0,2.0,0.475,,Público,Casado,Secundaria,0
+CL0194,37.0,47880.97,5.2,176635.17,48.0,20.37,Bueno,3.0,0.0,0.245,No,Público,Casado,Universitaria,0
+CL0195,64.0,39069.5,5.6,412210.7,60.0,13.66,Bueno,2.0,2.0,0.258,No,Independiente,Casado,Secundaria,0
+CL0196,24.0,21287.88,13.0,334000.18,12.0,17.46,Sin historial,0.0,0.0,1.2,No,Permanente,Soltero,Secundaria,1
+CL0197,36.0,38885.23,0.7,500000.0,18.0,16.01,Bueno,0.0,2.0,1.2,No,Público,Casado,Universitaria,2
+CL0198,26.0,18623.05,,123984.27,24.0,15.22,Malo,1.0,2.0,0.773,No,Permanente,Casado,Universitaria,2
+CL0199,36.0,20682.94,12.4,82364.63,24.0,36.08,Bueno,0.0,1.0,0.388,Sí,Permanente,Soltero,Secundaria,0
+CL0200,64.0,10138.72,6.1,166385.59,,12.36,Regular,4.0,0.0,1.2,Sí,,Unión libre,Posgrado,2
+CL0201,37.0,23014.3,1.6,360528.67,48.0,27.65,Bueno,,0.0,0.579,No,Independiente,Divorciado,Secundaria,0
+CL0202,61.0,19124.74,4.2,54686.16,48.0,36.63,Sin historial,0.0,1.0,0.249,No,Público,Casado,Secundaria,0
+CL0203,43.0,9036.86,3.3,137168.62,6.0,21.36,Bueno,3.0,1.0,1.2,No,Permanente,Casado,Universitaria,2
+CL0204,52.0,17986.34,3.2,63948.67,24.0,,Bueno,1.0,0.0,0.308,No,Permanente,,Universitaria,0
+CL0205,41.0,17706.28,2.4,53340.84,36.0,30.09,Regular,1.0,0.0,0.317,No,Temporal,Soltero,Universitaria,1
+CL0206,32.0,49721.1,4.0,500000.0,24.0,20.25,Regular,2.0,2.0,0.614,No,Permanente,Unión libre,Secundaria,1
+CL0207,55.0,30252.78,7.5,320103.76,12.0,24.42,Regular,0.0,0.0,1.2,Sí,Público,Casado,Secundaria,2
+CL0208,64.0,18616.82,2.6,160714.7,24.0,33.24,Bueno,1.0,0.0,0.614,No,Permanente,Divorciado,Primaria,0
+CL0209,32.0,21212.78,5.7,349200.44,24.0,31.38,Bueno,3.0,3.0,1.2,Sí,,Casado,Posgrado,2
+CL0210,56.0,,6.3,292459.85,12.0,33.02,Malo,4.0,1.0,1.2,No,Permanente,Divorciado,Secundaria,2
+CL0211,32.0,16546.39,8.5,48348.15,48.0,37.67,Regular,1.0,0.0,0.342,Sí,Independiente,Casado,Secundaria,0
+CL0212,53.0,10200.49,1.8,120951.25,24.0,21.63,Regular,2.0,0.0,0.748,No,Público,Soltero,Primaria,1
+CL0213,56.0,17025.16,3.8,244417.94,36.0,31.42,Bueno,1.0,0.0,0.746,Sí,Permanente,Casado,Universitaria,0
+CL0214,41.0,12273.18,2.2,132646.68,36.0,27.67,Bueno,2.0,0.0,0.838,No,Permanente,Divorciado,Secundaria,1
+CL0215,54.0,9300.77,4.0,164884.87,48.0,29.33,,1.0,1.0,0.816,Sí,Público,Casado,Universitaria,2
+CL0216,33.0,24506.61,4.0,318016.4,12.0,31.24,Regular,2.0,2.0,1.2,No,Temporal,Divorciado,Secundaria,2
+CL0217,24.0,22941.93,1.5,84111.73,12.0,31.49,Bueno,0.0,0.0,0.65,No,Permanente,Unión libre,Secundaria,0
+CL0218,25.0,6924.61,4.2,35819.4,24.0,35.03,Sin historial,4.0,1.0,0.373,No,Permanente,Unión libre,Primaria,1
+CL0219,41.0,17292.87,13.5,263196.27,24.0,21.08,Regular,3.0,0.0,1.184,Sí,Público,,Secundaria,2
+CL0220,61.0,31989.46,5.2,500000.0,18.0,28.99,Bueno,,1.0,1.2,,,Unión libre,Universitaria,2
+CL0221,26.0,33126.84,1.2,118376.39,48.0,19.29,Bueno,3.0,2.0,0.364,No,Permanente,Unión libre,Universitaria,0
+CL0222,41.0,32524.09,1.7,117258.1,18.0,27.46,,0.0,1.0,0.62,Sí,Permanente,Soltero,Secundaria,1
+CL0223,52.0,18900.21,3.6,268651.23,12.0,31.53,Bueno,2.0,1.0,1.2,No,,Unión libre,Secundaria,2
+CL0224,30.0,11623.12,1.8,35214.2,24.0,32.57,Regular,1.0,2.0,0.199,No,Permanente,Unión libre,Secundaria,1
+CL0225,53.0,10193.36,8.2,31568.45,48.0,22.92,Regular,0.0,0.0,0.252,No,Permanente,Soltero,Universitaria,0
+CL0226,34.0,22360.67,1.1,362713.85,48.0,25.23,Bueno,2.0,0.0,0.697,No,Permanente,Unión libre,Posgrado,0
+CL0227,57.0,22791.21,5.2,337473.94,36.0,20.68,Sin historial,1.0,1.0,0.701,No,Permanente,Unión libre,Universitaria,1
+CL0228,47.0,37554.86,0.9,500000.0,36.0,16.39,Bueno,2.0,0.0,0.849,No,Permanente,Casado,Primaria,0
+CL0229,45.0,33877.79,3.6,420362.88,36.0,18.77,Bueno,2.0,2.0,0.588,No,Temporal,Soltero,Secundaria,1
+CL0230,28.0,,1.6,123178.71,36.0,35.72,Regular,0.0,1.0,0.527,No,Temporal,Soltero,Posgrado,2
+CL0231,41.0,9332.08,5.9,153988.76,18.0,20.03,Regular,0.0,0.0,1.2,No,Independiente,Soltero,Secundaria,2
+CL0232,59.0,15522.06,7.3,105232.99,36.0,37.34,Bueno,2.0,1.0,0.41,Sí,Permanente,Soltero,Universitaria,0
+CL0233,21.0,20847.79,4.7,133596.25,48.0,18.28,Regular,2.0,2.0,0.298,No,Público,Soltero,,1
+CL0234,55.0,16553.95,7.6,267882.75,24.0,,Sin historial,0.0,1.0,1.2,No,Público,Unión libre,Universitaria,2
+CL0235,43.0,13462.78,0.3,,36.0,26.92,Malo,1.0,1.0,0.549,No,Público,Casado,Universitaria,2
+CL0236,53.0,21260.64,4.1,347202.27,24.0,30.12,Malo,2.0,1.0,0.942,Sí,Permanente,Soltero,Secundaria,2
+CL0237,50.0,14021.53,5.2,63018.65,36.0,28.74,Bueno,2.0,1.0,0.313,Sí,Permanente,Soltero,Universitaria,0
+CL0238,40.0,13096.36,5.7,225738.67,12.0,30.38,Bueno,3.0,1.0,1.2,Sí,Independiente,Unión libre,Secundaria,2
+CL0239,34.0,21956.64,5.0,259173.42,36.0,35.54,Regular,1.0,0.0,0.806,No,Permanente,Divorciado,Universitaria,1
+CL0240,49.0,14830.34,5.7,188175.67,48.0,26.65,Bueno,2.0,1.0,0.522,No,Permanente,Divorciado,Secundaria,0
+CL0241,27.0,21158.21,4.1,351754.59,12.0,,Regular,2.0,0.0,1.2,No,Permanente,,Universitaria,2
+CL0242,47.0,21499.57,1.2,173975.54,24.0,19.04,Bueno,1.0,0.0,0.651,No,Temporal,Casado,Universitaria,1
+CL0243,25.0,9885.66,2.4,133586.9,6.0,30.41,Bueno,0.0,0.0,1.2,No,Independiente,Unión libre,Universitaria,2
+CL0244,50.0,14197.82,8.2,,6.0,24.85,Bueno,0.0,3.0,1.2,No,Permanente,Soltero,Secundaria,2
+CL0245,49.0,40794.53,7.6,500000.0,60.0,26.26,Bueno,3.0,2.0,0.416,No,Público,Soltero,Primaria,0
+CL0246,24.0,9763.27,5.1,159640.05,24.0,27.51,Bueno,1.0,0.0,1.2,No,Independiente,Soltero,Universitaria,2
+CL0247,55.0,5775.42,6.0,74393.03,24.0,21.95,Regular,2.0,2.0,1.2,No,Permanente,Soltero,Universitaria,2
+CL0248,39.0,6644.28,7.1,20479.22,18.0,32.12,Regular,2.0,0.0,0.459,No,Permanente,Casado,Secundaria,0
+CL0249,56.0,,5.1,92681.62,60.0,30.81,Bueno,1.0,,0.249,No,Permanente,Soltero,Universitaria,0
+CL0250,22.0,18817.27,8.1,324854.78,18.0,30.57,Bueno,3.0,0.0,1.2,Sí,Público,Divorciado,Universitaria,1
+CL0251,29.0,17341.19,7.9,303443.21,36.0,30.6,Malo,2.0,1.0,0.786,No,Independiente,Unión libre,Universitaria,2
+CL0252,43.0,36074.1,16.1,500000.0,18.0,35.15,Bueno,0.0,2.0,1.2,No,Independiente,Unión libre,Universitaria,2
+CL0253,29.0,5500.0,2.5,14238.35,12.0,27.48,Regular,3.0,2.0,0.687,No,Independiente,Soltero,Posgrado,2
+CL0254,35.0,23000.92,2.5,186748.4,36.0,37.14,Regular,2.0,1.0,0.351,No,Permanente,Divorciado,Universitaria,1
+CL0255,50.0,43665.65,4.8,500000.0,6.0,15.1,Regular,1.0,0.0,1.2,No,Público,Soltero,Primaria,1
+CL0256,27.0,9949.19,11.9,139748.04,36.0,28.43,,2.0,0.0,0.529,Sí,Público,Divorciado,Posgrado,1
+CL0257,51.0,15012.41,8.5,50660.02,18.0,30.64,Regular,2.0,0.0,0.444,No,Independiente,Unión libre,Secundaria,0
+CL0258,25.0,12227.41,6.5,143694.35,36.0,24.41,Sin historial,1.0,0.0,0.731,No,Temporal,Soltero,Universitaria,1
+CL0259,28.0,11312.18,8.9,48483.03,48.0,19.49,Malo,5.0,1.0,0.217,No,Permanente,Soltero,Universitaria,1
+CL0260,47.0,15461.09,5.3,152931.04,36.0,26.3,Bueno,2.0,1.0,0.683,No,Permanente,Unión libre,Universitaria,1
+CL0261,56.0,40564.27,3.0,236691.35,6.0,21.48,Bueno,2.0,1.0,1.2,No,Permanente,Divorciado,Secundaria,1
+CL0262,28.0,50822.21,13.8,144872.71,36.0,35.64,Bueno,0.0,2.0,0.232,No,Temporal,Casado,Primaria,0
+CL0263,34.0,15379.02,5.0,50447.97,60.0,21.28,Bueno,1.0,1.0,0.177,No,Independiente,Soltero,Secundaria,0
+CL0264,62.0,,7.8,500000.0,18.0,16.57,Regular,1.0,2.0,0.873,No,Público,Casado,Universitaria,1
+CL0265,65.0,18865.56,0.3,262501.73,18.0,26.99,Bueno,2.0,0.0,1.2,No,Permanente,Casado,Universitaria,2
+CL0266,47.0,48535.76,0.4,500000.0,48.0,22.3,Bueno,2.0,0.0,0.502,No,Permanente,Casado,Primaria,0
+CL0267,41.0,17574.63,4.2,167307.65,12.0,14.49,Bueno,3.0,2.0,1.2,Sí,Permanente,Divorciado,Secundaria,2
+CL0268,36.0,,1.8,171243.76,36.0,26.69,Regular,1.0,0.0,0.556,Sí,Público,Casado,Universitaria,1
+CL0269,48.0,22618.81,4.5,174945.56,48.0,25.98,Regular,2.0,0.0,0.389,No,,Soltero,Secundaria,0
+CL0270,47.0,95000.0,2.5,500000.0,6.0,16.5,Sin historial,3.0,1.0,1.2,No,Temporal,Unión libre,Secundaria,1
+CL0271,34.0,29546.87,17.6,225293.41,36.0,27.54,Bueno,3.0,0.0,0.568,No,Temporal,Unión libre,Primaria,0
+CL0272,22.0,12538.14,7.4,174786.33,36.0,26.75,Bueno,3.0,1.0,0.888,No,Temporal,Unión libre,Universitaria,2
+CL0273,27.0,31523.07,9.4,467205.85,24.0,32.11,Sin historial,3.0,1.0,0.988,Sí,Permanente,Unión libre,Universitaria,1
+CL0274,64.0,15161.55,0.5,242789.69,48.0,21.4,Regular,0.0,0.0,0.654,No,Permanente,Casado,Universitaria,1
+CL0275,39.0,14131.53,6.4,83161.44,12.0,18.47,Regular,2.0,1.0,0.833,No,Permanente,Casado,Secundaria,1
+CL0276,42.0,30493.13,3.3,318115.09,24.0,36.73,Regular,4.0,0.0,0.91,No,Permanente,Soltero,Secundaria,1
+CL0277,42.0,18819.02,9.5,104918.18,48.0,26.59,Bueno,2.0,3.0,0.446,Sí,Temporal,Soltero,Universitaria,1
+CL0278,56.0,21563.19,5.8,56083.55,12.0,12.71,Malo,1.0,0.0,0.525,No,Permanente,Unión libre,Posgrado,1
+CL0279,23.0,18642.85,3.6,248419.8,48.0,33.34,Regular,5.0,0.0,0.444,No,Independiente,Casado,Secundaria,1
+CL0280,24.0,22262.23,1.3,240069.22,12.0,17.12,Regular,0.0,2.0,1.144,No,Temporal,Unión libre,Universitaria,2
+CL0281,33.0,23371.14,4.2,317446.37,24.0,32.44,Regular,1.0,1.0,1.105,Sí,Temporal,Divorciado,Universitaria,2
+CL0282,42.0,6375.35,8.1,21688.73,12.0,30.33,Bueno,0.0,1.0,0.534,No,Público,Unión libre,,0
+CL0283,,26692.58,9.9,478555.75,36.0,37.19,Bueno,1.0,0.0,1.141,No,Permanente,Soltero,Secundaria,1
+CL0284,43.0,10779.65,2.9,193058.97,48.0,37.11,Regular,1.0,2.0,0.634,No,Independiente,Soltero,Primaria,2
+CL0285,40.0,8368.76,15.8,79001.07,48.0,19.13,Regular,1.0,0.0,0.633,No,Permanente,Soltero,Primaria,0
+CL0286,63.0,17915.11,7.7,284078.81,60.0,31.93,Bueno,4.0,1.0,0.533,Sí,Independiente,Casado,Universitaria,1
+CL0287,28.0,19374.55,1.8,114253.6,36.0,20.24,Bueno,1.0,1.0,0.367,No,Temporal,Soltero,Universitaria,0
+CL0288,46.0,12633.38,,174354.02,48.0,28.36,Sin historial,2.0,0.0,0.469,No,Permanente,Divorciado,Secundaria,0
+CL0289,45.0,29219.56,3.4,469488.6,,27.54,Bueno,3.0,0.0,0.98,No,Permanente,Casado,Primaria,1
+CL0290,42.0,8842.54,2.8,132944.58,60.0,13.42,Bueno,3.0,0.0,0.409,No,Independiente,Unión libre,Primaria,0
+CL0291,57.0,14790.01,5.3,221678.37,36.0,12.13,Regular,1.0,1.0,1.039,No,Independiente,Soltero,Universitaria,2
+CL0292,33.0,13411.2,3.9,,48.0,13.5,Malo,0.0,1.0,0.46,No,Independiente,Soltero,Universitaria,2
+CL0293,63.0,18032.0,3.0,272640.94,,15.33,Regular,2.0,,1.2,No,Temporal,,Secundaria,2
+CL0294,35.0,21566.61,0.9,281471.8,24.0,18.7,Malo,,0.0,0.747,Sí,Independiente,Casado,Universitaria,2
+CL0295,45.0,10627.34,5.9,43776.38,36.0,35.58,Bueno,2.0,2.0,0.46,No,Temporal,,Secundaria,1
+CL0296,44.0,27553.41,0.8,105445.54,18.0,25.48,Sin historial,1.0,0.0,0.634,No,Permanente,Casado,Universitaria,0
+CL0297,59.0,19152.29,7.7,274849.81,18.0,32.72,Sin historial,2.0,1.0,1.2,No,Temporal,Divorciado,Universitaria,2
+CL0298,40.0,6535.18,0.5,78470.69,60.0,33.8,Regular,2.0,0.0,0.486,No,Temporal,Unión libre,Secundaria,1
+CL0299,33.0,6299.97,0.8,64952.8,24.0,31.11,Regular,2.0,0.0,0.914,No,Independiente,Unión libre,Universitaria,2
+CL0300,21.0,18375.07,1.8,303486.12,12.0,22.18,Bueno,3.0,0.0,1.2,No,Temporal,Soltero,Universitaria,2
+CL0301,37.0,16382.91,2.7,205661.97,24.0,34.46,Bueno,3.0,1.0,1.032,No,Temporal,Casado,Posgrado,2
+CL0302,58.0,17477.07,2.2,145729.89,24.0,31.29,Bueno,2.0,1.0,0.649,Sí,Público,Unión libre,Universitaria,1
+CL0303,21.0,18217.46,2.6,157087.5,36.0,31.32,Bueno,2.0,0.0,0.465,No,Público,,Secundaria,0
+CL0304,61.0,20943.51,4.6,244702.08,60.0,35.44,Sin historial,2.0,1.0,0.365,No,Permanente,Divorciado,Universitaria,0
+CL0305,45.0,31155.1,1.8,441293.44,60.0,27.57,Bueno,2.0,0.0,0.484,No,Público,Casado,Universitaria,0
+CL0306,27.0,10040.86,4.6,110747.2,36.0,25.74,Regular,1.0,1.0,0.485,No,Permanente,Casado,Secundaria,1
+CL0307,34.0,9710.29,0.3,98464.03,36.0,35.14,Bueno,,0.0,0.571,No,Independiente,Divorciado,Posgrado,1
+CL0308,45.0,10139.54,1.8,138206.1,24.0,23.82,Bueno,,0.0,1.2,Sí,Permanente,,,2
+CL0309,35.0,21686.17,0.7,288084.13,48.0,33.1,Bueno,1.0,1.0,0.61,Sí,Permanente,Unión libre,Universitaria,1
+CL0310,25.0,36689.54,7.7,500000.0,18.0,13.4,Bueno,0.0,2.0,0.906,No,Público,Soltero,Secundaria,1
+CL0311,50.0,14592.88,2.0,43790.73,12.0,12.03,Regular,2.0,0.0,0.641,Sí,Permanente,Soltero,Primaria,1
+CL0312,51.0,5500.0,5.7,77435.79,60.0,25.74,Sin historial,2.0,1.0,0.402,No,Independiente,Soltero,Secundaria,1
+CL0313,26.0,7246.91,0.6,74064.63,48.0,13.91,Bueno,1.0,2.0,0.529,Sí,Temporal,Casado,Universitaria,1
+CL0314,33.0,11700.14,9.8,37383.0,24.0,37.39,Sin historial,1.0,1.0,0.356,No,Permanente,Divorciado,Universitaria,0
+CL0315,31.0,13612.93,4.0,175118.92,36.0,12.14,Regular,1.0,0.0,0.683,No,Público,Soltero,Secundaria,1
+CL0316,50.0,14778.26,3.7,198984.0,24.0,30.67,Regular,4.0,0.0,0.969,No,Temporal,Divorciado,Primaria,2
+CL0317,53.0,18896.76,0.9,196111.23,24.0,18.33,Bueno,3.0,1.0,0.828,No,Público,Divorciado,Universitaria,1
+CL0318,53.0,15585.02,1.6,229112.01,18.0,37.16,Bueno,2.0,1.0,1.2,Sí,Público,Soltero,,2
+CL0319,63.0,32947.24,3.1,224172.02,12.0,21.92,Malo,1.0,1.0,,No,Permanente,Soltero,Secundaria,2
+CL0320,55.0,12755.48,1.6,66717.74,36.0,12.71,Regular,2.0,1.0,0.4,No,Permanente,Divorciado,Universitaria,1
+CL0321,35.0,11513.22,7.2,87635.67,24.0,12.7,Bueno,2.0,0.0,0.725,No,Permanente,Unión libre,Secundaria,0
+CL0322,25.0,24074.48,3.9,206097.01,36.0,26.39,Malo,5.0,1.0,,Sí,Temporal,Soltero,Primaria,2
+CL0323,48.0,7949.97,1.7,104422.36,18.0,37.65,Bueno,0.0,0.0,1.007,No,Permanente,Divorciado,Secundaria,1
+CL0324,62.0,22922.09,6.4,355941.53,60.0,37.47,Malo,0.0,1.0,0.502,No,Permanente,Unión libre,Universitaria,2
+CL0325,64.0,19573.47,2.8,264920.87,36.0,20.77,Bueno,2.0,0.0,0.625,No,Independiente,Unión libre,Secundaria,0
+CL0326,31.0,17058.99,6.3,81606.81,48.0,24.55,Sin historial,1.0,0.0,0.247,No,Permanente,Unión libre,Universitaria,0
+CL0327,,44314.97,2.5,348292.33,12.0,14.61,Bueno,2.0,2.0,1.2,No,Independiente,Soltero,Secundaria,2
+CL0328,22.0,13138.63,5.4,59578.69,,25.58,Bueno,3.0,0.0,,No,Temporal,Casado,Posgrado,0
+CL0329,27.0,57451.13,2.7,500000.0,48.0,27.59,Regular,0.0,1.0,0.436,No,Permanente,Soltero,Primaria,0
+CL0330,45.0,16342.73,7.2,97578.36,24.0,18.53,Bueno,1.0,2.0,0.379,No,Permanente,Unión libre,Primaria,0
+CL0331,45.0,9165.18,0.6,95374.61,12.0,27.91,Sin historial,2.0,0.0,1.2,No,Permanente,Divorciado,Secundaria,2
+CL0332,37.0,19225.29,1.2,282021.11,18.0,35.39,Regular,3.0,0.0,1.113,No,Independiente,Unión libre,Primaria,2
+CL0333,34.0,10235.23,3.3,130345.94,18.0,12.02,Bueno,1.0,1.0,1.2,No,Permanente,Unión libre,Secundaria,2
+CL0334,58.0,12235.05,2.1,82880.03,24.0,17.95,Bueno,1.0,4.0,0.752,No,Independiente,Soltero,Universitaria,2
+CL0335,41.0,23014.84,2.7,168603.68,24.0,17.46,Sin historial,2.0,,0.561,Sí,Independiente,Unión libre,Universitaria,1
+CL0336,57.0,25111.88,5.8,312739.05,18.0,15.22,Regular,1.0,0.0,1.2,No,Permanente,Divorciado,Universitaria,2
+CL0337,64.0,13138.92,2.6,141788.44,36.0,16.32,Malo,3.0,0.0,0.593,No,Público,Soltero,Primaria,2
+CL0338,35.0,31843.83,4.7,112800.27,12.0,28.27,Bueno,2.0,0.0,0.606,No,Público,Soltero,Universitaria,0
+CL0339,30.0,34966.83,1.8,500000.0,24.0,14.67,Sin historial,1.0,0.0,1.2,Sí,Permanente,Unión libre,Secundaria,1
+CL0340,63.0,40761.45,0.5,415840.65,36.0,31.2,Regular,3.0,1.0,0.387,No,Público,Soltero,Universitaria,0
+CL0341,49.0,24753.03,6.2,236979.97,12.0,35.06,Regular,2.0,2.0,1.2,No,Permanente,Soltero,,2
+CL0342,34.0,39160.03,11.2,202654.31,18.0,36.09,Bueno,0.0,1.0,0.43,No,Independiente,Divorciado,Secundaria,0
+CL0343,48.0,6575.37,4.4,52812.72,18.0,29.16,Bueno,2.0,0.0,1.008,No,Permanente,Soltero,Secundaria,1
+CL0344,44.0,,3.5,113777.24,6.0,17.13,Sin historial,4.0,,1.2,Sí,Independiente,Casado,Universitaria,2
+CL0345,61.0,11483.58,4.0,72711.4,24.0,14.22,Sin historial,2.0,0.0,0.772,No,Independiente,Casado,Secundaria,1
+CL0346,32.0,19753.78,8.9,218842.35,6.0,18.03,Bueno,1.0,0.0,1.2,Sí,Público,Casado,Universitaria,1
+CL0347,65.0,13510.59,4.4,126950.99,18.0,37.01,Sin historial,2.0,0.0,1.2,No,Público,Casado,Posgrado,2
+CL0348,63.0,16884.3,6.4,273984.29,60.0,37.02,Bueno,1.0,0.0,0.499,Sí,Permanente,Casado,Secundaria,0
+CL0349,29.0,52089.68,6.2,500000.0,60.0,21.93,Bueno,2.0,0.0,0.493,No,Independiente,Divorciado,Secundaria,0
+CL0350,28.0,16851.25,7.6,92876.93,18.0,20.47,Bueno,2.0,1.0,0.532,No,Permanente,Soltero,Secundaria,0
+CL0351,44.0,23227.95,3.4,83659.8,24.0,25.26,Bueno,1.0,3.0,0.264,No,Permanente,Soltero,Universitaria,1
+CL0352,23.0,,2.4,237144.97,24.0,19.58,Bueno,1.0,1.0,0.65,No,Permanente,Casado,Secundaria,1
+CL0353,34.0,19286.65,5.5,345574.0,48.0,37.47,Bueno,4.0,2.0,0.746,No,Público,Divorciado,Secundaria,1
+CL0354,40.0,18561.32,7.2,293595.56,48.0,17.75,Bueno,1.0,1.0,0.577,No,Independiente,Casado,Secundaria,0
+CL0355,64.0,23673.33,8.1,56322.6,12.0,21.6,Regular,3.0,0.0,0.433,Sí,Permanente,Soltero,Posgrado,0
+CL0356,65.0,35117.16,9.6,211412.92,12.0,23.16,Malo,2.0,1.0,1.2,No,Público,Unión libre,Universitaria,2
+CL0357,27.0,45779.55,,123306.14,24.0,15.25,Regular,2.0,1.0,0.228,No,Independiente,Unión libre,Universitaria,0
+CL0358,61.0,21934.52,2.3,331923.47,48.0,21.95,Bueno,0.0,0.0,0.413,No,Permanente,Casado,Posgrado,0
+CL0359,25.0,,4.4,289179.17,48.0,34.27,,1.0,0.0,0.356,No,Temporal,Soltero,Universitaria,1
+CL0360,54.0,9823.67,4.1,100392.96,12.0,15.65,Bueno,0.0,2.0,0.974,No,Independiente,Divorciado,Posgrado,2
+CL0361,59.0,17627.12,3.8,191627.91,36.0,27.18,Regular,2.0,0.0,0.601,No,Independiente,Divorciado,Secundaria,1
+CL0362,61.0,31029.24,5.5,187392.41,12.0,22.57,Regular,5.0,0.0,1.175,Sí,Temporal,Divorciado,Secundaria,2
+CL0363,31.0,29786.45,3.2,346303.64,36.0,16.43,Bueno,3.0,2.0,0.622,No,Temporal,Divorciado,Universitaria,1
+CL0364,61.0,20783.43,3.2,51764.7,,12.32,Bueno,0.0,0.0,0.231,Sí,Permanente,Casado,Secundaria,0
+CL0365,26.0,30122.95,11.7,371602.36,24.0,19.11,Malo,1.0,0.0,0.953,No,Temporal,Casado,Secundaria,2
+CL0366,44.0,24232.44,3.5,333218.86,12.0,13.61,Sin historial,0.0,,1.2,No,Permanente,Divorciado,Universitaria,2
+CL0367,42.0,,7.5,457105.49,36.0,21.8,Regular,5.0,0.0,0.798,No,Permanente,Casado,Universitaria,1
+CL0368,35.0,21691.45,7.8,158648.67,24.0,33.07,Sin historial,1.0,3.0,0.87,Sí,Permanente,Divorciado,Secundaria,2
+CL0369,21.0,15212.79,4.4,231541.81,48.0,30.71,Sin historial,1.0,0.0,0.529,No,Independiente,Unión libre,Secundaria,1
+CL0370,55.0,,3.3,299276.03,24.0,36.63,Bueno,2.0,4.0,0.934,No,Permanente,Divorciado,,2
+CL0371,36.0,5500.0,1.8,22290.16,48.0,23.1,Regular,2.0,0.0,,No,Permanente,Soltero,Secundaria,0
+CL0372,50.0,22836.45,0.8,116975.32,18.0,30.4,Bueno,1.0,0.0,0.631,No,Permanente,Unión libre,Secundaria,0
+CL0373,39.0,5500.0,5.7,67065.54,12.0,29.3,Regular,2.0,1.0,1.2,No,Público,Divorciado,Secundaria,2
+CL0374,37.0,7169.71,5.0,47539.9,24.0,17.64,Bueno,0.0,4.0,0.648,No,Permanente,Soltero,Universitaria,2
+CL0375,60.0,23718.22,6.3,92760.23,6.0,19.89,Sin historial,0.0,0.0,1.176,Sí,Permanente,Unión libre,Secundaria,1
+CL0376,25.0,24056.66,2.6,107761.9,18.0,25.78,Regular,0.0,1.0,0.503,No,Permanente,Soltero,Secundaria,1
+CL0377,54.0,9761.39,12.4,45389.24,36.0,32.71,Bueno,1.0,0.0,0.421,No,Independiente,Divorciado,Universitaria,0
+CL0378,,12504.83,5.3,120604.77,12.0,24.01,Bueno,5.0,2.0,1.2,No,Temporal,Divorciado,Secundaria,2
+CL0379,38.0,39313.51,3.4,460682.29,12.0,17.92,Bueno,2.0,0.0,1.2,Sí,Permanente,Soltero,Secundaria,1
+CL0380,32.0,14176.05,0.4,68363.1,12.0,37.83,Regular,3.0,1.0,0.597,No,Público,Unión libre,Secundaria,1
+CL0381,21.0,63521.4,2.8,500000.0,12.0,15.01,Sin historial,1.0,1.0,1.2,No,Independiente,Casado,Universitaria,2
+CL0382,63.0,18480.48,6.5,120052.93,48.0,36.85,Bueno,2.0,1.0,0.285,No,Temporal,Divorciado,Primaria,0
+CL0383,63.0,23154.53,9.5,161732.78,60.0,33.04,Bueno,4.0,1.0,0.258,Sí,,Casado,Secundaria,0
+CL0384,31.0,45017.52,3.9,251016.7,6.0,33.81,Regular,1.0,1.0,1.2,No,Público,Unión libre,Universitaria,2
+CL0385,22.0,19882.41,10.5,289553.47,48.0,32.67,Bueno,5.0,0.0,0.474,No,Público,Soltero,Universitaria,0
+CL0386,26.0,10659.82,1.7,185022.72,36.0,,Regular,2.0,0.0,1.018,Sí,Independiente,Soltero,Universitaria,2
+CL0387,24.0,17416.55,,172075.47,60.0,28.45,Bueno,2.0,1.0,0.238,No,Independiente,Divorciado,Posgrado,0
+CL0388,58.0,18141.19,5.2,48482.15,24.0,31.68,Bueno,1.0,0.0,0.416,No,Público,Casado,Universitaria,0
+CL0389,61.0,8733.47,5.8,53877.73,18.0,31.39,Bueno,2.0,0.0,,No,Público,Divorciado,,0
+CL0390,27.0,16071.75,4.3,72785.82,,19.06,Sin historial,2.0,0.0,0.441,Sí,Permanente,Divorciado,Secundaria,0
+CL0391,54.0,12299.58,4.9,190449.11,48.0,16.71,Bueno,4.0,,0.55,No,Público,Divorciado,Primaria,0
+CL0392,29.0,30758.53,1.7,103276.8,36.0,20.53,Bueno,4.0,1.0,0.206,Sí,Independiente,Soltero,Secundaria,0
+CL0393,37.0,18855.55,8.9,329286.16,24.0,24.48,Regular,1.0,0.0,1.2,No,Temporal,Soltero,Secundaria,2
+CL0394,47.0,15835.16,7.1,180777.68,18.0,26.92,Sin historial,4.0,1.0,0.977,No,Permanente,Unión libre,Secundaria,2
+CL0395,53.0,17450.54,4.7,179458.5,36.0,33.76,Bueno,3.0,2.0,0.562,No,Permanente,Divorciado,Universitaria,1
+CL0396,60.0,20915.44,7.2,325394.26,48.0,31.99,Bueno,2.0,1.0,0.594,Sí,Independiente,Divorciado,Universitaria,1
+CL0397,23.0,25971.99,9.1,63391.44,24.0,29.58,Regular,0.0,2.0,0.246,,Independiente,Unión libre,Secundaria,1
+CL0398,29.0,10675.26,5.7,154091.44,36.0,18.85,Bueno,0.0,1.0,0.471,Sí,Permanente,Soltero,Secundaria,0
+CL0399,33.0,10432.2,13.3,40327.39,,24.45,Regular,0.0,2.0,,No,Temporal,Unión libre,Secundaria,2
+CL0400,34.0,33965.47,6.0,500000.0,24.0,20.72,,0.0,3.0,0.757,No,Permanente,Casado,Secundaria,1
+CL0401,65.0,14746.2,1.9,154345.81,36.0,18.11,Bueno,5.0,2.0,0.436,No,Temporal,Divorciado,Secundaria,1
+CL0402,55.0,8486.76,4.6,25274.17,48.0,12.27,Bueno,1.0,2.0,0.255,No,Temporal,Unión libre,Secundaria,1
+CL0403,35.0,23614.66,7.3,362058.09,60.0,20.83,Regular,2.0,1.0,0.557,Sí,Independiente,Soltero,Secundaria,1
+CL0404,64.0,23870.04,9.1,58171.91,24.0,18.66,Bueno,2.0,2.0,0.334,Sí,Permanente,Divorciado,Posgrado,0
+CL0405,43.0,7971.54,4.3,33591.52,24.0,26.87,Bueno,2.0,0.0,0.468,No,Permanente,Divorciado,Secundaria,0
+CL0406,43.0,20988.73,1.8,309902.64,24.0,13.62,Bueno,1.0,0.0,1.2,No,Permanente,Unión libre,Universitaria,1
+CL0407,40.0,27725.19,,261668.62,12.0,19.03,Regular,2.0,1.0,0.899,Sí,Temporal,Divorciado,,2
+CL0408,27.0,22729.95,1.1,366002.64,18.0,,Bueno,2.0,3.0,1.187,No,Público,Soltero,Secundaria,2
+CL0409,63.0,26189.55,,318644.81,,28.68,,2.0,1.0,1.2,No,Independiente,Casado,Secundaria,2
+CL0410,21.0,8545.65,2.8,102346.64,24.0,26.77,Regular,1.0,1.0,1.147,No,Independiente,Soltero,Posgrado,2
+CL0411,28.0,22194.46,2.2,148164.93,12.0,20.77,Bueno,2.0,,1.2,No,Permanente,Casado,Secundaria,2
+CL0412,31.0,15663.45,6.9,64829.27,24.0,15.83,Sin historial,0.0,0.0,0.434,Sí,Permanente,Casado,Secundaria,0
+CL0413,33.0,14185.72,10.3,246530.2,48.0,36.91,Malo,2.0,2.0,0.884,Sí,Público,Casado,Posgrado,2
+CL0414,26.0,29861.69,2.2,109794.36,18.0,27.19,Bueno,1.0,1.0,0.45,No,Temporal,,Secundaria,1
+CL0415,21.0,41736.32,4.3,436735.93,36.0,29.66,Bueno,1.0,0.0,0.752,No,,Unión libre,Secundaria,0
+CL0416,51.0,49633.91,3.3,315726.14,60.0,25.82,Bueno,3.0,1.0,0.42,No,,Soltero,Universitaria,0
+CL0417,64.0,38126.71,9.3,237386.45,36.0,32.97,Bueno,0.0,1.0,0.298,No,Independiente,Casado,Secundaria,0
+CL0418,26.0,17416.48,3.6,200522.54,12.0,35.31,Regular,4.0,1.0,1.2,Sí,Permanente,Divorciado,Posgrado,2
+CL0419,34.0,22460.69,1.6,331675.79,24.0,21.95,Sin historial,3.0,1.0,,No,Permanente,Unión libre,Primaria,2
+CL0420,43.0,28205.68,3.7,407145.37,36.0,29.94,Malo,1.0,1.0,0.856,No,Independiente,Soltero,Universitaria,2
+CL0421,62.0,19775.0,8.1,314438.85,36.0,17.98,Bueno,1.0,0.0,0.61,Sí,Permanente,Casado,Secundaria,0
+CL0422,52.0,19879.54,3.2,132923.43,12.0,28.95,Bueno,0.0,0.0,1.2,No,Temporal,Divorciado,Universitaria,2
+CL0423,55.0,29102.82,2.4,275080.5,24.0,22.38,Bueno,4.0,0.0,0.559,No,Independiente,Soltero,Universitaria,0
+CL0424,47.0,17906.53,,38487.46,36.0,12.18,Regular,2.0,0.0,0.321,No,Público,Divorciado,Universitaria,0
+CL0425,39.0,12387.19,1.7,172797.86,18.0,36.84,Bueno,,1.0,1.128,,Permanente,Casado,Universitaria,2
+CL0426,29.0,14728.89,3.3,100708.64,36.0,34.58,Sin historial,2.0,,0.625,Sí,Permanente,Unión libre,Universitaria,1
+CL0427,59.0,26217.35,2.5,287968.66,12.0,19.56,Malo,0.0,1.0,,No,Temporal,Casado,Secundaria,2
+CL0428,57.0,18530.48,14.8,87256.41,24.0,37.94,Bueno,2.0,0.0,0.545,No,Permanente,Unión libre,Primaria,0
+CL0429,22.0,22306.68,0.6,337062.68,48.0,20.25,Regular,2.0,1.0,0.534,Sí,Público,Divorciado,Secundaria,1
+CL0430,53.0,26744.11,1.9,403203.71,18.0,23.93,Regular,,0.0,1.2,No,Independiente,Soltero,Secundaria,2
+CL0431,24.0,,2.4,241446.16,36.0,,Malo,3.0,1.0,1.03,No,Permanente,Casado,Secundaria,2
+CL0432,54.0,,1.7,76694.95,24.0,19.92,Bueno,,0.0,0.224,No,Independiente,Unión libre,Universitaria,0
+CL0433,58.0,22785.72,5.1,407393.62,24.0,23.71,Bueno,2.0,0.0,1.034,No,Permanente,Casado,Universitaria,1
+CL0434,26.0,,2.1,55949.18,60.0,29.31,Regular,2.0,,0.333,No,Temporal,Casado,Posgrado,1
+CL0435,40.0,40896.25,1.0,284267.34,24.0,15.39,Bueno,4.0,1.0,0.477,Sí,Público,Divorciado,Secundaria,0
+CL0436,26.0,14046.33,,84128.69,18.0,22.98,Regular,1.0,0.0,0.883,Sí,Permanente,Soltero,Universitaria,1
+CL0437,46.0,7444.45,3.0,46755.04,60.0,20.04,Bueno,4.0,0.0,0.258,Sí,Permanente,Soltero,Universitaria,0
+CL0438,62.0,10412.39,2.2,112897.19,36.0,29.6,Regular,1.0,1.0,0.647,No,Público,Unión libre,Posgrado,1
+CL0439,24.0,10550.74,9.2,61584.34,36.0,15.54,,3.0,1.0,0.44,No,Temporal,Soltero,Universitaria,2
+CL0440,38.0,19038.55,5.2,158026.46,6.0,18.05,Bueno,1.0,1.0,1.2,No,Permanente,Soltero,Secundaria,2
+CL0441,64.0,15913.26,4.8,198751.93,12.0,30.5,Bueno,2.0,0.0,1.2,Sí,Permanente,,Primaria,1
+CL0442,34.0,15371.47,5.3,236358.17,36.0,16.06,Regular,0.0,1.0,0.54,Sí,Permanente,Casado,Posgrado,1
+CL0443,26.0,,5.1,340354.09,18.0,22.97,Bueno,5.0,1.0,1.103,No,,Soltero,Universitaria,2
+CL0444,42.0,,3.2,256684.08,18.0,30.53,Regular,4.0,1.0,1.147,Sí,Permanente,Unión libre,Universitaria,2
+CL0445,43.0,22012.2,2.1,,48.0,31.9,Regular,1.0,1.0,0.3,No,Permanente,Casado,Universitaria,0
+CL0446,50.0,23177.37,4.1,349001.35,,14.47,Bueno,2.0,2.0,1.2,No,Permanente,Casado,Universitaria,2
+CL0447,35.0,25962.28,3.1,67408.42,12.0,34.15,Malo,2.0,2.0,0.364,No,Independiente,Casado,Universitaria,2
+CL0448,64.0,5803.12,0.6,36136.41,6.0,30.82,Regular,1.0,0.0,1.2,No,Público,Soltero,Universitaria,2
+CL0449,44.0,15139.84,1.6,44101.49,24.0,20.82,Regular,2.0,1.0,,No,Independiente,Divorciado,Universitaria,1
+CL0450,33.0,5577.02,2.8,70710.28,36.0,31.86,Bueno,2.0,0.0,0.597,Sí,Independiente,Soltero,Secundaria,1
+CL0451,64.0,18870.57,7.0,148963.1,48.0,30.94,Bueno,2.0,1.0,0.357,No,Independiente,Casado,Primaria,0
+CL0452,,18452.92,4.1,229421.02,12.0,27.62,Bueno,0.0,1.0,1.2,Sí,Permanente,Casado,Primaria,2
+CL0453,43.0,32878.32,1.8,248313.36,12.0,26.52,,4.0,0.0,0.756,Sí,Permanente,Unión libre,Secundaria,1
+CL0454,22.0,35551.05,1.4,330335.08,36.0,31.1,Malo,0.0,1.0,0.62,No,Permanente,Unión libre,Universitaria,2
+CL0455,47.0,20682.69,8.0,192915.23,24.0,37.98,Malo,2.0,1.0,,Sí,Permanente,Casado,Universitaria,2
+CL0456,45.0,14049.29,3.3,38344.59,24.0,27.04,Bueno,0.0,1.0,0.277,No,Público,Unión libre,Secundaria,0
+CL0457,27.0,24157.85,0.1,214609.27,60.0,33.03,Regular,0.0,1.0,0.374,No,Permanente,Soltero,Secundaria,1
+CL0458,49.0,13837.97,3.4,169612.41,36.0,31.35,Malo,0.0,0.0,0.762,No,Independiente,Soltero,Secundaria,2
+CL0459,58.0,18485.84,6.0,198479.43,24.0,34.25,Regular,1.0,0.0,0.864,No,Permanente,Divorciado,Universitaria,1
+CL0460,25.0,31821.61,1.4,101973.63,60.0,36.82,Bueno,2.0,0.0,0.333,No,Temporal,Unión libre,Universitaria,0
+CL0461,53.0,,3.9,172728.99,12.0,17.02,Malo,2.0,1.0,1.2,No,Permanente,Unión libre,Secundaria,2
+CL0462,27.0,28814.94,4.2,200027.67,60.0,16.3,Bueno,2.0,0.0,0.269,Sí,Permanente,Divorciado,Secundaria,0
+CL0463,54.0,26852.03,1.5,59905.72,36.0,27.25,Bueno,2.0,1.0,0.367,No,Permanente,Divorciado,Universitaria,0
+CL0464,39.0,10942.29,8.5,49125.73,36.0,,Sin historial,0.0,0.0,0.453,Sí,Independiente,Unión libre,Secundaria,0
+CL0465,21.0,31608.07,4.2,,60.0,26.84,Regular,0.0,,0.29,Sí,Temporal,Divorciado,Universitaria,0
+CL0466,64.0,27166.44,2.8,189253.01,36.0,,Bueno,2.0,0.0,0.527,Sí,,Unión libre,Posgrado,0
+CL0467,28.0,19566.72,3.3,256522.21,24.0,36.22,Regular,2.0,2.0,0.6,No,Público,Soltero,Primaria,2
+CL0468,47.0,12164.15,1.2,71165.82,18.0,22.85,Sin historial,2.0,1.0,0.647,No,Temporal,Unión libre,Secundaria,2
+CL0469,29.0,11532.94,1.2,165667.67,36.0,30.67,Bueno,1.0,1.0,0.443,,Público,Divorciado,Secundaria,0
+CL0470,62.0,13764.0,2.6,90617.15,36.0,17.12,Regular,3.0,0.0,0.322,No,Permanente,Divorciado,Secundaria,0
+CL0471,54.0,24933.14,,297547.59,18.0,25.9,Bueno,0.0,0.0,1.2,No,Permanente,Unión libre,Secundaria,1
+CL0472,57.0,10937.28,3.1,161734.61,36.0,12.57,Bueno,,0.0,0.936,No,Permanente,Divorciado,Primaria,1
+CL0473,40.0,23532.97,9.0,192238.43,36.0,25.1,Bueno,0.0,1.0,0.338,Sí,,Soltero,Primaria,0
+CL0474,42.0,9344.66,5.8,25687.34,24.0,26.18,Regular,2.0,0.0,0.281,Sí,,Soltero,Universitaria,0
+CL0475,49.0,16535.89,0.7,174736.87,6.0,31.12,Bueno,1.0,0.0,1.2,No,Temporal,Casado,Primaria,2
+CL0476,56.0,19649.99,7.9,352256.43,24.0,28.89,,2.0,5.0,1.2,Sí,Público,Soltero,Universitaria,2
+CL0477,59.0,70993.78,2.6,500000.0,6.0,21.32,Regular,0.0,0.0,1.2,No,Permanente,Divorciado,Secundaria,1
+CL0478,21.0,8673.28,6.2,,12.0,12.15,Regular,2.0,0.0,0.621,No,Independiente,Soltero,Secundaria,1
+CL0479,50.0,41570.0,2.8,500000.0,24.0,15.0,Regular,0.0,0.0,0.602,No,Temporal,Unión libre,Primaria,1
+CL0480,25.0,20089.23,4.1,151055.53,12.0,37.3,Malo,2.0,1.0,1.117,Sí,,Divorciado,Primaria,2
+CL0481,33.0,23194.5,1.3,105868.04,18.0,35.98,Bueno,0.0,0.0,0.496,No,Permanente,Soltero,Secundaria,0
+CL0482,58.0,19744.25,4.7,249856.28,36.0,20.45,Bueno,0.0,1.0,0.963,No,Permanente,Soltero,Universitaria,1
+CL0483,32.0,23626.54,6.7,236593.8,24.0,18.73,Regular,2.0,0.0,1.117,No,Permanente,,Universitaria,1
+CL0484,56.0,17000.52,0.8,180676.24,60.0,23.35,Regular,0.0,0.0,0.619,No,Independiente,Divorciado,Primaria,1
+CL0485,41.0,41161.29,6.7,500000.0,60.0,29.94,Bueno,1.0,1.0,0.422,No,Temporal,Soltero,Primaria,0
+CL0486,31.0,14392.56,2.1,106284.72,36.0,21.28,Bueno,3.0,0.0,0.599,No,Permanente,Soltero,Secundaria,0
+CL0487,36.0,34484.15,10.9,437035.43,60.0,13.75,Bueno,3.0,0.0,,Sí,Independiente,Divorciado,Universitaria,0
+CL0488,44.0,12979.47,6.3,102006.48,48.0,22.47,Bueno,3.0,1.0,0.347,No,Independiente,Unión libre,Secundaria,0
+CL0489,55.0,17896.98,5.5,48028.02,24.0,18.78,Sin historial,1.0,0.0,0.372,No,Público,Unión libre,Secundaria,0
+CL0490,48.0,10259.37,3.3,82569.89,36.0,20.45,Regular,2.0,2.0,0.453,Sí,Temporal,Casado,Universitaria,2
+CL0491,62.0,23760.72,,408697.49,12.0,16.24,Bueno,3.0,0.0,1.2,No,,Casado,Universitaria,1
+CL0492,60.0,40959.76,2.6,398628.56,36.0,29.13,Regular,0.0,0.0,0.703,No,Temporal,Casado,Universitaria,1
+CL0493,54.0,17729.41,1.6,66160.61,24.0,25.69,Regular,2.0,1.0,,No,Independiente,Soltero,,1
+CL0494,48.0,16601.34,2.2,215904.23,6.0,19.04,Bueno,0.0,2.0,1.2,Sí,Temporal,Casado,Secundaria,2
+CL0495,34.0,10021.49,7.5,174514.92,18.0,26.4,Bueno,4.0,0.0,1.2,No,Permanente,Divorciado,Secundaria,1
+CL0496,39.0,16308.07,4.0,269525.49,60.0,24.81,Regular,2.0,3.0,0.485,Sí,Público,Unión libre,Universitaria,2
+CL0497,26.0,7703.96,3.6,85909.73,24.0,32.7,Bueno,1.0,3.0,,No,Independiente,Divorciado,Universitaria,2
+CL0498,37.0,,2.6,89809.22,12.0,36.86,Regular,1.0,1.0,0.788,No,Temporal,Casado,Secundaria,2
+CL0499,62.0,20957.64,3.4,236629.42,12.0,15.4,Regular,1.0,2.0,1.2,No,Temporal,Divorciado,Universitaria,2
+CL0500,40.0,38215.0,2.5,500000.0,24.0,34.98,Regular,1.0,0.0,1.099,No,Independiente,Casado,Secundaria,2
+CL0501,26.0,86733.2,5.9,500000.0,48.0,30.32,Sin historial,2.0,0.0,0.361,No,Permanente,Unión libre,Universitaria,0
+CL0502,50.0,13398.58,3.1,202338.68,48.0,30.01,Malo,2.0,2.0,0.79,No,Permanente,Unión libre,Primaria,2
+CL0503,64.0,40739.0,,378368.43,24.0,21.73,Regular,2.0,0.0,0.592,No,Permanente,Divorciado,Secundaria,0
+CL0504,60.0,21154.12,7.1,82537.62,18.0,20.94,,1.0,1.0,0.595,Sí,Permanente,Divorciado,Primaria,0
+CL0505,33.0,17023.33,1.6,189074.29,6.0,12.15,Regular,2.0,0.0,1.2,,Permanente,Soltero,Universitaria,2
+CL0506,41.0,23469.41,4.0,105679.5,24.0,37.54,Malo,1.0,0.0,0.376,No,Independiente,Divorciado,Primaria,1
+CL0507,44.0,19140.85,0.6,56950.41,48.0,27.77,Sin historial,1.0,0.0,0.282,No,Permanente,Unión libre,Secundaria,0
+CL0508,32.0,19658.08,1.1,196161.79,36.0,22.46,Malo,4.0,0.0,0.339,Sí,Independiente,,Universitaria,1
+CL0509,33.0,14778.71,2.8,,,26.14,Bueno,2.0,1.0,0.676,No,Público,Soltero,Universitaria,1
+CL0510,31.0,8574.65,2.5,134333.53,36.0,13.05,Regular,2.0,1.0,0.68,Sí,Permanente,Casado,Universitaria,1
+CL0511,65.0,7915.14,2.5,114970.33,24.0,16.51,Malo,5.0,0.0,0.78,No,Independiente,Divorciado,Universitaria,2
+CL0512,54.0,26497.63,6.3,416432.73,36.0,28.21,Regular,1.0,0.0,1.153,No,Temporal,Divorciado,Universitaria,2
+CL0513,58.0,15888.34,6.5,224996.38,36.0,25.37,Regular,4.0,0.0,0.584,No,Público,Soltero,Universitaria,0
+CL0514,57.0,13328.73,4.6,,36.0,32.46,Regular,2.0,,0.772,No,Temporal,Casado,Secundaria,2
+CL0515,64.0,18586.75,1.6,40188.29,36.0,29.13,Regular,2.0,1.0,0.244,No,Permanente,Divorciado,Primaria,0
+CL0516,25.0,28645.13,3.4,344246.77,60.0,27.64,Bueno,1.0,1.0,0.48,No,Permanente,Divorciado,Secundaria,0
+CL0517,60.0,20429.32,11.8,80240.42,24.0,33.2,Bueno,0.0,0.0,0.441,No,Público,Casado,,0
+CL0518,23.0,12896.3,15.5,37898.02,6.0,13.77,Malo,1.0,0.0,1.2,Sí,Permanente,Divorciado,Secundaria,2
+CL0519,42.0,36315.04,7.1,163511.9,18.0,29.96,Sin historial,0.0,1.0,0.501,No,Independiente,Divorciado,Secundaria,0
+CL0520,47.0,44093.96,1.6,500000.0,36.0,30.61,Malo,0.0,1.0,0.544,No,Permanente,,Secundaria,2
+CL0521,37.0,24283.01,3.4,337572.46,,19.15,Bueno,2.0,,0.704,No,Independiente,Soltero,Universitaria,1
+CL0522,27.0,31604.06,4.4,500000.0,36.0,17.09,Bueno,2.0,0.0,0.863,No,Temporal,Soltero,Universitaria,1
+CL0523,29.0,36629.31,3.9,500000.0,36.0,17.56,Bueno,0.0,0.0,0.964,No,Permanente,Soltero,Universitaria,0
+CL0524,58.0,34443.67,7.6,500000.0,18.0,17.15,Malo,2.0,0.0,0.829,No,Permanente,Unión libre,Universitaria,2
+CL0525,35.0,,6.1,107021.69,36.0,25.62,Regular,4.0,0.0,0.25,Sí,Permanente,Casado,Secundaria,0
+CL0526,34.0,25709.53,1.5,412743.98,36.0,,Sin historial,2.0,1.0,0.911,No,Independiente,Unión libre,,2
+CL0527,62.0,24620.61,2.3,379605.35,24.0,29.14,Bueno,3.0,1.0,1.2,Sí,Independiente,Soltero,Secundaria,2
+CL0528,27.0,10117.18,7.1,161241.28,24.0,,Regular,2.0,0.0,0.907,No,Permanente,Unión libre,Secundaria,1
+CL0529,62.0,27198.68,9.2,120407.74,12.0,12.7,Malo,1.0,1.0,0.639,Sí,Temporal,Unión libre,Secundaria,2
+CL0530,62.0,8776.46,4.4,,24.0,20.3,Bueno,1.0,0.0,0.469,Sí,Permanente,Divorciado,Universitaria,0
+CL0531,47.0,11950.12,9.9,200534.27,,16.99,Sin historial,4.0,0.0,0.65,Sí,Independiente,Casado,Secundaria,0
+CL0532,28.0,37891.68,4.1,181168.7,60.0,37.71,Regular,,0.0,0.222,No,,Unión libre,Secundaria,0
+CL0533,28.0,29367.59,1.8,231943.69,36.0,19.88,Bueno,3.0,0.0,0.325,Sí,Público,Casado,Secundaria,0
+CL0534,33.0,41923.22,5.7,389708.09,18.0,17.77,Bueno,4.0,1.0,1.056,Sí,Público,,Secundaria,1
+CL0535,46.0,15932.32,19.9,63587.17,36.0,17.12,Malo,1.0,1.0,0.248,Sí,Permanente,Unión libre,Universitaria,1
+CL0536,27.0,9816.2,1.2,22873.2,36.0,21.72,Regular,1.0,1.0,0.184,No,Permanente,Unión libre,Universitaria,0
+CL0537,41.0,16208.41,9.7,290218.83,24.0,27.75,Regular,2.0,2.0,1.2,No,Público,Divorciado,Universitaria,2
+CL0538,26.0,19567.85,5.5,,48.0,32.33,Malo,0.0,0.0,0.581,No,Permanente,Soltero,Universitaria,2
+CL0539,45.0,19321.42,2.2,320685.47,12.0,21.48,Bueno,2.0,2.0,1.2,Sí,Permanente,Soltero,Secundaria,2
+CL0540,21.0,34511.58,0.6,226154.7,6.0,28.28,Malo,3.0,1.0,1.2,Sí,Permanente,Unión libre,Secundaria,2
+CL0541,52.0,15166.24,0.3,83742.29,12.0,24.53,Sin historial,2.0,1.0,1.106,Sí,Independiente,Unión libre,Universitaria,2
+CL0542,23.0,22452.22,2.4,197890.83,12.0,34.01,Bueno,1.0,1.0,1.102,No,Independiente,Divorciado,Secundaria,2
+CL0543,29.0,10740.54,4.9,99383.4,48.0,26.8,Regular,2.0,0.0,0.539,Sí,Público,Unión libre,Secundaria,1
+CL0544,28.0,23699.29,6.7,,24.0,19.54,Bueno,0.0,0.0,0.267,Sí,,Soltero,Secundaria,0
+CL0545,58.0,,7.8,268116.98,18.0,30.29,Bueno,4.0,0.0,1.035,Sí,Permanente,Casado,Universitaria,1
+CL0546,23.0,12248.13,4.6,219813.18,24.0,33.32,Bueno,0.0,1.0,1.2,No,Permanente,Divorciado,Primaria,2
+CL0547,40.0,16249.54,4.1,169954.82,24.0,24.1,Malo,3.0,1.0,0.609,No,Independiente,Divorciado,Posgrado,2
+CL0548,47.0,16717.8,2.9,137288.9,24.0,37.67,Bueno,1.0,0.0,0.435,Sí,Permanente,Divorciado,Secundaria,0
+CL0549,44.0,15945.64,5.0,132094.16,12.0,34.86,Bueno,1.0,,1.2,No,,Casado,Secundaria,2
+CL0550,51.0,49009.22,2.2,173357.08,36.0,17.12,,2.0,0.0,,No,Temporal,Soltero,Secundaria,0
+CL0551,57.0,17524.95,1.3,109681.46,12.0,32.46,Bueno,1.0,0.0,0.836,No,Independiente,Soltero,Secundaria,1
+CL0552,38.0,16177.6,4.0,162328.05,48.0,27.62,Malo,1.0,0.0,0.505,Sí,Independiente,Divorciado,Secundaria,2
+CL0553,58.0,5836.74,6.4,52002.83,18.0,25.91,Sin historial,3.0,0.0,0.642,No,Temporal,Casado,Universitaria,1
+CL0554,35.0,11313.05,1.1,121282.19,36.0,25.36,Bueno,3.0,0.0,0.645,No,Independiente,Divorciado,Secundaria,1
+CL0555,65.0,16007.87,2.4,249483.46,48.0,34.19,Bueno,0.0,1.0,0.568,No,Permanente,Soltero,Secundaria,1
+CL0556,43.0,12686.67,3.8,71094.54,12.0,27.88,Sin historial,2.0,1.0,,No,Independiente,Casado,Primaria,1
+CL0557,54.0,39555.7,3.8,96619.82,12.0,25.98,Bueno,3.0,0.0,0.43,Sí,Independiente,Divorciado,Secundaria,0
+CL0558,60.0,,5.4,44124.75,60.0,13.27,Bueno,3.0,0.0,0.172,No,Temporal,Soltero,Posgrado,0
+CL0559,56.0,37577.86,11.6,155824.15,24.0,23.66,Sin historial,1.0,1.0,0.473,No,Permanente,Soltero,Secundaria,0
+CL0560,59.0,19138.62,0.4,212969.35,36.0,35.61,Malo,0.0,0.0,0.836,Sí,Público,Casado,Universitaria,2
+CL0561,45.0,18882.7,12.0,281936.78,6.0,30.51,Regular,4.0,0.0,1.2,Sí,Público,Soltero,Secundaria,2
+CL0562,22.0,17618.2,11.3,285219.19,18.0,13.32,Regular,1.0,0.0,,No,Independiente,Unión libre,Secundaria,2
+CL0563,43.0,18538.67,6.8,225463.81,36.0,34.98,Sin historial,1.0,0.0,0.449,Sí,Público,Soltero,Universitaria,0
+CL0564,29.0,47613.1,4.4,402344.6,48.0,33.49,,3.0,1.0,0.51,No,Temporal,Soltero,Primaria,1
+CL0565,61.0,5500.0,2.2,24597.29,18.0,26.21,Regular,1.0,0.0,0.444,No,Permanente,Unión libre,Universitaria,1
+CL0566,31.0,6152.88,6.8,51823.82,48.0,12.58,Malo,3.0,0.0,,No,Temporal,Casado,Secundaria,2
+CL0567,31.0,13722.36,4.5,100429.04,36.0,26.62,Regular,0.0,0.0,0.563,Sí,Permanente,Unión libre,Secundaria,1
+CL0568,32.0,18648.41,2.9,296890.41,12.0,13.42,Regular,2.0,0.0,1.2,No,Temporal,Divorciado,Universitaria,2
+CL0569,49.0,27040.3,6.6,264657.21,18.0,20.33,Bueno,4.0,0.0,0.707,No,Independiente,Divorciado,Secundaria,0
+CL0570,46.0,23997.96,7.4,134847.76,18.0,28.35,Regular,5.0,0.0,0.579,,Permanente,Unión libre,Posgrado,0
+CL0571,63.0,14975.8,9.1,99152.03,24.0,35.74,Regular,4.0,,0.575,Sí,Permanente,Divorciado,,1
+CL0572,39.0,32402.8,2.0,135557.85,36.0,21.3,Bueno,3.0,1.0,0.346,Sí,Independiente,Unión libre,Secundaria,0
+CL0573,33.0,32602.15,8.4,500000.0,,34.36,Bueno,1.0,0.0,1.136,Sí,Independiente,Soltero,Secundaria,1
+CL0574,23.0,,3.0,57431.68,18.0,35.88,Malo,4.0,1.0,0.532,Sí,Público,Divorciado,Universitaria,2
+CL0575,21.0,31413.33,4.4,69283.36,36.0,12.55,Bueno,4.0,2.0,0.235,No,Permanente,Unión libre,Secundaria,0
+CL0576,37.0,,5.0,105913.5,36.0,18.23,Bueno,2.0,0.0,0.224,Sí,,Soltero,Universitaria,0
+CL0577,,13584.85,7.9,203419.33,36.0,30.46,Bueno,1.0,1.0,0.853,Sí,,Unión libre,Secundaria,1
+CL0578,44.0,27155.24,6.2,281748.34,36.0,31.68,Bueno,0.0,0.0,0.779,No,Permanente,Soltero,Secundaria,0
+CL0579,61.0,,2.9,236190.43,18.0,22.2,Malo,2.0,1.0,1.2,Sí,Independiente,Unión libre,Secundaria,2
+CL0580,25.0,18513.64,0.4,142993.93,36.0,29.08,Bueno,2.0,3.0,0.439,Sí,Temporal,Unión libre,Universitaria,2
+CL0581,25.0,41591.47,5.4,128885.63,24.0,27.92,Bueno,1.0,1.0,0.378,No,Independiente,Soltero,Universitaria,0
+CL0582,58.0,5500.0,4.3,86341.92,24.0,31.23,Malo,1.0,4.0,1.2,No,Permanente,Casado,Universitaria,2
+CL0583,25.0,8482.83,1.2,43010.56,12.0,,Bueno,2.0,0.0,0.848,No,Permanente,Soltero,Secundaria,1
+CL0584,23.0,9629.99,4.6,24353.74,36.0,14.23,Bueno,0.0,1.0,0.214,No,Temporal,Soltero,Secundaria,0
+CL0585,39.0,15149.65,3.8,169119.58,36.0,16.11,Malo,4.0,0.0,0.447,No,Permanente,Soltero,Secundaria,1
+CL0586,62.0,16082.57,9.1,,24.0,15.45,Regular,1.0,0.0,0.454,No,Permanente,Divorciado,Secundaria,0
+CL0587,52.0,8074.75,12.5,28521.55,48.0,36.24,Regular,,1.0,0.226,No,Permanente,Casado,Secundaria,0
+CL0588,25.0,10761.06,7.3,159328.6,48.0,35.75,Malo,0.0,0.0,0.521,No,Permanente,Soltero,Universitaria,2
+CL0589,58.0,11522.57,3.6,113678.83,12.0,32.73,Sin historial,3.0,0.0,1.2,No,Independiente,Unión libre,Secundaria,2
+CL0590,58.0,,4.1,419141.7,,15.03,Bueno,3.0,0.0,0.296,No,Permanente,Unión libre,Primaria,0
+CL0591,57.0,49835.56,2.0,377655.01,24.0,26.93,Malo,0.0,0.0,0.728,No,Independiente,Soltero,Universitaria,2
+CL0592,61.0,14750.97,2.3,201614.13,60.0,16.87,Regular,0.0,0.0,0.565,No,Temporal,Unión libre,Primaria,1
+CL0593,31.0,15146.96,3.5,46374.94,18.0,,,1.0,1.0,0.39,Sí,Temporal,Soltero,Posgrado,0
+CL0594,65.0,9832.65,3.2,37990.31,18.0,18.94,,1.0,0.0,0.444,No,,Unión libre,Secundaria,1
+CL0595,35.0,6477.27,,76821.67,24.0,33.55,Bueno,2.0,,0.939,Sí,Independiente,Divorciado,Primaria,1
+CL0596,57.0,17348.16,,,18.0,15.76,,0.0,1.0,1.173,No,Independiente,Casado,Universitaria,2
+CL0597,47.0,10686.19,10.0,187643.03,36.0,28.8,,2.0,0.0,1.128,No,Permanente,Unión libre,Universitaria,2
+CL0598,56.0,17656.48,8.9,141124.57,24.0,37.58,Regular,1.0,0.0,0.48,No,Independiente,Soltero,Universitaria,1
+CL0599,49.0,7672.62,10.2,23334.29,18.0,29.86,Bueno,1.0,,0.343,Sí,Permanente,Casado,Secundaria,0
+CL0600,49.0,12166.48,14.8,128971.98,36.0,14.06,Sin historial,1.0,2.0,0.805,No,Temporal,Divorciado,Secundaria,2
+CL0601,,20075.81,2.0,245196.89,48.0,35.6,Regular,0.0,1.0,0.477,No,Temporal,Soltero,Universitaria,1
+CL0602,56.0,22627.95,14.4,95798.7,48.0,28.72,Bueno,1.0,0.0,0.265,Sí,Permanente,Divorciado,Secundaria,0
+CL0603,54.0,23275.01,2.9,252435.91,24.0,23.86,Bueno,0.0,0.0,0.567,Sí,Permanente,Soltero,Universitaria,0
+CL0604,27.0,8948.64,5.9,46213.23,18.0,29.15,Regular,0.0,0.0,0.491,No,Permanente,Casado,Secundaria,0
+CL0605,58.0,29602.18,0.9,459297.98,12.0,34.86,Bueno,5.0,0.0,1.2,Sí,Permanente,Soltero,Secundaria,1
+CL0606,45.0,11913.29,2.6,183018.92,48.0,24.41,Regular,1.0,0.0,0.726,No,Temporal,Soltero,Primaria,1
+CL0607,35.0,26202.18,7.4,232519.86,36.0,25.81,Regular,1.0,1.0,0.636,No,Permanente,Casado,,1
+CL0608,44.0,18392.07,,321270.67,36.0,23.76,Bueno,0.0,1.0,0.929,Sí,Independiente,Unión libre,Secundaria,1
+CL0609,64.0,8677.71,2.8,153390.52,48.0,13.89,Regular,3.0,0.0,0.841,No,Público,Unión libre,Posgrado,1
+CL0610,59.0,,4.1,63245.1,12.0,32.46,Bueno,4.0,0.0,0.937,Sí,Permanente,Casado,Secundaria,1
+CL0611,58.0,22617.43,2.4,178302.72,36.0,15.29,Sin historial,3.0,1.0,0.406,Sí,Permanente,Casado,Secundaria,0
+CL0612,41.0,25917.07,7.4,300771.32,18.0,22.26,,2.0,1.0,0.977,No,Permanente,Soltero,Secundaria,2
+CL0613,,17119.66,,57477.63,12.0,22.06,Bueno,3.0,0.0,0.595,Sí,Público,Unión libre,Universitaria,0
+CL0614,38.0,42959.13,2.0,348935.02,24.0,19.28,Regular,1.0,1.0,0.733,No,Permanente,Soltero,Universitaria,1
+CL0615,51.0,32197.91,3.8,198942.94,24.0,22.47,,3.0,0.0,0.54,No,Permanente,Divorciado,Secundaria,0
+CL0616,49.0,16064.49,1.1,276836.2,60.0,28.07,Sin historial,3.0,0.0,0.653,Sí,Público,Soltero,Secundaria,1
+CL0617,32.0,27947.78,4.5,239942.12,24.0,20.1,Bueno,0.0,0.0,0.595,No,Temporal,Unión libre,Universitaria,0
+CL0618,32.0,53589.71,5.5,500000.0,48.0,16.49,Regular,1.0,0.0,0.5,No,Permanente,Casado,Secundaria,0
+CL0619,23.0,54382.22,4.8,445242.78,36.0,34.6,Sin historial,1.0,0.0,0.654,Sí,Público,Divorciado,Universitaria,0
+CL0620,27.0,9415.63,,38688.76,36.0,37.24,Bueno,0.0,1.0,0.337,No,Público,Casado,Universitaria,0
+CL0621,40.0,11113.69,3.5,175712.16,60.0,23.92,Regular,3.0,0.0,0.604,No,Temporal,Divorciado,Secundaria,1
+CL0622,42.0,41866.08,3.5,84011.43,24.0,20.5,Bueno,0.0,0.0,0.221,No,Permanente,Divorciado,Universitaria,0
+CL0623,28.0,10336.86,3.4,29925.77,24.0,13.23,Regular,2.0,1.0,0.416,No,Temporal,Casado,Universitaria,1
+CL0624,39.0,8938.55,2.5,69990.19,12.0,12.96,Bueno,5.0,,0.941,No,Permanente,Casado,Primaria,1
+CL0625,48.0,14159.19,2.8,183933.15,18.0,22.21,Sin historial,1.0,2.0,,No,Temporal,Casado,Secundaria,2
+CL0626,31.0,23310.3,5.4,174064.27,48.0,,Bueno,1.0,2.0,0.314,Sí,Permanente,Casado,Secundaria,0
+CL0627,36.0,,,53527.52,24.0,31.0,Bueno,2.0,0.0,0.264,No,Independiente,Casado,Universitaria,0
+CL0628,37.0,12935.31,1.7,91652.37,24.0,21.08,Malo,3.0,0.0,0.567,No,Independiente,Soltero,Universitaria,2
+CL0629,43.0,12768.15,3.5,75583.54,18.0,37.17,Malo,1.0,0.0,0.569,No,Público,Casado,Secundaria,2
+CL0630,37.0,12503.21,1.4,26090.66,24.0,23.15,Regular,1.0,1.0,0.312,Sí,Independiente,Divorciado,Secundaria,1
+CL0631,54.0,11404.87,2.6,120399.28,36.0,19.2,Regular,2.0,,0.564,No,Permanente,Divorciado,Primaria,1
+CL0632,35.0,64888.4,2.9,250880.27,,23.09,Bueno,4.0,1.0,0.45,Sí,Permanente,Soltero,Primaria,0
+CL0633,40.0,21788.93,4.3,143805.64,48.0,17.5,Regular,1.0,1.0,0.409,No,Temporal,Unión libre,Secundaria,1
+CL0634,38.0,30129.0,4.2,369352.53,36.0,35.03,Bueno,1.0,1.0,0.932,No,Permanente,Soltero,Primaria,1
+CL0635,29.0,14136.75,3.7,192285.97,48.0,21.39,Bueno,5.0,0.0,0.801,No,Permanente,Unión libre,Primaria,0
+CL0636,51.0,16701.43,5.1,103804.23,18.0,29.11,Sin historial,0.0,1.0,0.498,No,Independiente,Unión libre,Universitaria,1
+CL0637,31.0,12494.84,1.9,90801.24,36.0,22.12,Regular,0.0,0.0,0.51,No,Permanente,Divorciado,Universitaria,0
+CL0638,34.0,5500.0,4.3,32728.01,12.0,35.45,Bueno,2.0,0.0,1.166,No,Permanente,Unión libre,Primaria,2
+CL0639,56.0,8669.97,6.3,150079.07,24.0,28.7,Bueno,0.0,1.0,1.2,No,Temporal,Divorciado,Universitaria,2
+CL0640,63.0,6834.14,1.8,34500.9,36.0,24.69,Sin historial,1.0,0.0,0.279,No,Público,Divorciado,Secundaria,0
+CL0641,51.0,5500.0,0.7,27119.89,36.0,15.44,Bueno,2.0,0.0,0.373,No,Independiente,Unión libre,Secundaria,0
+CL0642,62.0,9586.19,7.4,87431.47,12.0,35.45,Bueno,2.0,0.0,1.2,No,Permanente,Casado,Posgrado,2
+CL0643,59.0,38340.1,1.4,192808.6,48.0,26.22,Bueno,2.0,1.0,0.314,No,Temporal,Casado,Secundaria,0
+CL0644,42.0,18053.34,2.5,81372.46,12.0,19.41,Bueno,1.0,2.0,0.489,No,Público,Casado,Primaria,1
+CL0645,55.0,37621.69,6.1,132957.78,36.0,34.83,Bueno,2.0,1.0,0.335,No,Permanente,Casado,Secundaria,0
+CL0646,35.0,23192.09,1.8,283934.73,60.0,13.42,Sin historial,2.0,2.0,0.398,No,Independiente,Casado,Universitaria,1
+CL0647,41.0,28450.85,7.1,335529.87,36.0,20.17,Bueno,3.0,0.0,0.546,Sí,Independiente,Casado,Secundaria,0
+CL0648,45.0,11271.5,2.2,139795.98,48.0,25.96,,3.0,0.0,0.68,No,Independiente,Unión libre,Posgrado,1
+CL0649,64.0,24678.78,2.0,354703.17,36.0,20.84,Regular,2.0,1.0,,No,Permanente,Casado,Secundaria,2
+CL0650,59.0,27620.65,1.4,,48.0,24.4,Regular,4.0,1.0,0.223,No,Público,,Primaria,0
+CL0651,43.0,13472.02,2.2,224912.41,36.0,18.87,Regular,3.0,1.0,0.564,No,Permanente,Unión libre,Secundaria,1
+CL0652,50.0,25166.61,5.6,345569.61,,15.38,Regular,0.0,0.0,0.823,No,Permanente,Casado,Universitaria,1
+CL0653,30.0,25258.78,2.5,,18.0,12.96,Regular,4.0,0.0,1.2,Sí,Permanente,Soltero,Secundaria,2
+CL0654,57.0,13674.28,7.4,185086.78,36.0,16.1,Regular,4.0,1.0,0.522,No,Temporal,Soltero,Universitaria,1
+CL0655,45.0,9976.66,3.9,77172.36,18.0,36.78,Malo,1.0,,0.895,No,Permanente,,Universitaria,2
+CL0656,44.0,9645.58,4.1,62971.36,60.0,26.96,Regular,0.0,3.0,0.267,Sí,Independiente,Divorciado,Secundaria,2
+CL0657,55.0,19401.47,1.9,169962.18,18.0,24.71,Malo,2.0,1.0,0.66,Sí,Público,Unión libre,Primaria,2
+CL0658,49.0,22145.32,8.1,,18.0,,Bueno,1.0,0.0,0.529,,Permanente,Soltero,,0
+CL0659,24.0,11963.75,6.3,110311.61,48.0,30.42,Regular,2.0,2.0,0.431,No,Independiente,Unión libre,Universitaria,1
+CL0660,33.0,18772.49,6.2,50502.8,18.0,15.67,Regular,2.0,0.0,0.436,Sí,Público,Casado,Universitaria,0
+CL0661,28.0,25319.28,3.3,52237.1,24.0,19.18,Bueno,0.0,1.0,0.233,No,Permanente,Casado,Secundaria,0
+CL0662,54.0,25991.66,1.3,439362.58,36.0,29.05,Malo,1.0,0.0,1.09,Sí,Independiente,Divorciado,Posgrado,2
+CL0663,22.0,43436.7,4.3,,12.0,24.46,Bueno,3.0,2.0,0.951,Sí,Público,Divorciado,Secundaria,1
+CL0664,30.0,37341.68,5.4,410368.3,12.0,32.02,Bueno,0.0,1.0,1.2,No,Independiente,Unión libre,Universitaria,2
+CL0665,47.0,10665.99,5.5,79543.04,24.0,35.32,Malo,2.0,0.0,0.561,Sí,Temporal,Unión libre,Universitaria,2
+CL0666,52.0,,,500000.0,18.0,33.41,Bueno,1.0,2.0,0.932,No,Público,,Primaria,1
+CL0667,43.0,13814.71,4.8,224699.19,18.0,16.79,Bueno,1.0,0.0,1.2,Sí,Independiente,Divorciado,Secundaria,2
+CL0668,59.0,32866.4,2.2,408794.98,6.0,14.38,Bueno,2.0,0.0,1.2,No,Permanente,Unión libre,Secundaria,1
+CL0669,62.0,19204.86,2.3,223539.04,24.0,,Malo,1.0,0.0,0.746,No,Permanente,Unión libre,Universitaria,2
+CL0670,26.0,14747.72,1.4,138086.91,24.0,32.37,Bueno,2.0,0.0,0.981,Sí,Temporal,Soltero,Secundaria,2
+CL0671,63.0,6845.13,7.5,51551.72,6.0,35.76,Regular,2.0,0.0,1.2,No,Permanente,Divorciado,Universitaria,2
+CL0672,48.0,16834.16,12.1,221819.58,36.0,36.06,Malo,0.0,1.0,0.835,No,Permanente,Divorciado,Secundaria,2
+CL0673,49.0,7846.83,19.7,138855.11,36.0,19.75,Regular,1.0,1.0,0.75,Sí,,Casado,Secundaria,1
+CL0674,25.0,31493.63,4.5,277021.85,12.0,33.85,Sin historial,2.0,2.0,1.2,No,Independiente,Casado,Universitaria,2
+CL0675,48.0,42606.49,4.8,352580.77,24.0,25.94,,2.0,0.0,0.708,Sí,Independiente,Divorciado,Secundaria,2
+CL0676,53.0,11934.93,3.4,105621.93,48.0,33.39,Bueno,2.0,1.0,0.405,No,Permanente,Divorciado,Universitaria,0
+CL0677,47.0,21842.44,4.4,192403.58,36.0,26.26,Sin historial,3.0,0.0,0.67,No,Permanente,Casado,Secundaria,0
+CL0678,24.0,12413.76,1.8,221585.57,24.0,15.79,Regular,0.0,0.0,1.2,Sí,Permanente,Soltero,Primaria,2
+CL0679,44.0,13093.35,3.4,174252.22,24.0,14.06,Bueno,0.0,1.0,1.014,No,Permanente,Divorciado,Primaria,1
+CL0680,63.0,28324.94,,219431.93,18.0,36.89,Bueno,2.0,0.0,0.827,No,Independiente,Unión libre,Secundaria,1
+CL0681,53.0,18112.0,3.1,143882.42,48.0,23.07,Regular,2.0,0.0,0.339,No,Permanente,Divorciado,Universitaria,0
+CL0682,27.0,48162.33,2.1,428295.6,60.0,21.11,Bueno,3.0,1.0,0.441,Sí,Público,Unión libre,Secundaria,0
+CL0683,64.0,14190.08,,36715.34,60.0,21.26,Regular,1.0,2.0,0.303,Sí,Permanente,Unión libre,Secundaria,1
+CL0684,64.0,32053.48,5.9,334800.6,18.0,21.85,Bueno,2.0,0.0,1.14,No,,Soltero,Primaria,1
+CL0685,28.0,,,292423.68,24.0,36.57,Regular,2.0,2.0,,Sí,Independiente,Unión libre,Universitaria,2
+CL0686,57.0,28658.46,2.3,360210.61,12.0,13.63,Bueno,1.0,0.0,1.2,No,Permanente,Casado,Universitaria,1
+CL0687,39.0,14466.48,1.3,74860.18,24.0,15.1,Malo,2.0,0.0,0.509,No,Permanente,Soltero,Universitaria,1
+CL0688,47.0,18002.55,5.9,245708.67,24.0,32.53,,2.0,0.0,1.2,No,Permanente,Divorciado,Posgrado,1
+CL0689,41.0,17361.35,3.8,234575.06,36.0,26.28,Bueno,1.0,0.0,,No,Independiente,Casado,Primaria,0
+CL0690,56.0,11680.72,0.7,72427.79,12.0,15.34,,1.0,0.0,0.696,Sí,Permanente,Soltero,Primaria,0
+CL0691,65.0,26626.73,4.2,318615.3,60.0,12.9,Regular,1.0,0.0,0.323,Sí,Independiente,Divorciado,Secundaria,0
+CL0692,56.0,26454.01,4.9,311500.85,12.0,17.83,Regular,4.0,3.0,1.2,No,Independiente,Divorciado,Secundaria,2
+CL0693,62.0,25641.85,1.0,395823.03,6.0,18.78,Regular,1.0,1.0,1.2,No,Público,Casado,Universitaria,2
+CL0694,63.0,43081.85,5.5,179959.65,48.0,12.37,Bueno,0.0,1.0,0.314,No,Independiente,Casado,Universitaria,0
+CL0695,25.0,41054.91,1.1,210095.06,36.0,17.62,Malo,0.0,1.0,0.207,Sí,Independiente,Soltero,Primaria,1
+CL0696,32.0,15052.61,2.1,147146.97,24.0,31.2,Bueno,0.0,1.0,0.97,No,,Unión libre,Universitaria,2
+CL0697,53.0,22713.27,1.1,61469.43,36.0,34.24,Bueno,1.0,,0.22,Sí,Temporal,Unión libre,Primaria,0
+CL0698,47.0,13128.56,1.9,113555.57,18.0,35.35,Regular,2.0,0.0,1.014,No,Independiente,Unión libre,,2
+CL0699,23.0,18739.17,1.3,273807.47,12.0,22.14,,0.0,0.0,1.2,Sí,Independiente,Divorciado,Secundaria,2
+CL0700,25.0,13301.92,7.4,58254.83,24.0,20.3,Regular,1.0,0.0,0.308,No,Permanente,Casado,Universitaria,0
+CL0701,44.0,45096.71,3.2,,24.0,38.0,Bueno,0.0,1.0,0.593,No,Independiente,Unión libre,Primaria,0
+CL0702,48.0,22596.72,2.7,403042.05,36.0,32.0,Bueno,1.0,0.0,0.704,No,Permanente,Unión libre,Posgrado,0
+CL0703,28.0,16409.41,7.9,165648.4,18.0,25.97,Regular,0.0,2.0,0.935,No,Temporal,Divorciado,,2
+CL0704,28.0,35668.25,7.6,355725.92,36.0,18.62,Bueno,2.0,1.0,0.521,Sí,Permanente,Unión libre,Secundaria,0
+CL0705,26.0,5606.53,2.9,61339.35,48.0,20.35,Bueno,2.0,0.0,0.416,No,Permanente,Soltero,Secundaria,0
+CL0706,46.0,6110.53,4.7,30406.42,12.0,25.4,Sin historial,2.0,2.0,0.57,No,Permanente,Unión libre,Universitaria,1
+CL0707,21.0,28659.41,2.4,124800.9,6.0,26.09,Regular,1.0,0.0,1.031,No,,Divorciado,Universitaria,1
+CL0708,46.0,19125.61,3.6,245528.35,24.0,12.36,Bueno,3.0,0.0,0.726,No,Permanente,Unión libre,Secundaria,0
+CL0709,42.0,21232.14,1.6,176911.9,48.0,36.94,,2.0,1.0,0.26,No,Permanente,Unión libre,Universitaria,0
+CL0710,41.0,8919.62,5.2,59212.95,36.0,26.97,Regular,0.0,0.0,0.238,Sí,Temporal,Unión libre,Universitaria,0
+CL0711,51.0,18265.1,8.1,45704.14,36.0,27.32,Bueno,1.0,2.0,0.263,No,Permanente,Unión libre,Universitaria,0
+CL0712,44.0,55684.45,7.2,500000.0,24.0,17.5,Bueno,3.0,0.0,1.026,No,Público,Casado,Secundaria,0
+CL0713,53.0,29109.96,4.0,73277.39,18.0,31.89,Bueno,1.0,,0.401,No,Independiente,Divorciado,Universitaria,0
+CL0714,55.0,20309.92,0.6,284333.4,,31.17,,1.0,1.0,0.54,No,Permanente,Soltero,Secundaria,1
+CL0715,62.0,14531.1,2.3,117873.62,18.0,14.47,Regular,2.0,0.0,1.037,No,Permanente,Divorciado,Secundaria,2
+CL0716,56.0,14890.98,3.6,172422.73,36.0,27.47,Bueno,0.0,1.0,0.758,No,Temporal,Soltero,Posgrado,1
+CL0717,44.0,5735.71,,34201.17,12.0,29.11,Bueno,4.0,0.0,0.787,No,Permanente,Soltero,Secundaria,1
+CL0718,43.0,21316.32,1.0,95633.42,18.0,33.72,Regular,0.0,1.0,0.451,No,Temporal,Unión libre,Primaria,1
+CL0719,31.0,29452.73,9.6,310261.18,36.0,17.36,Regular,0.0,2.0,0.627,,Independiente,Unión libre,Universitaria,1
+CL0720,47.0,7777.07,6.6,,24.0,34.82,Regular,0.0,2.0,1.2,No,Independiente,,Universitaria,2
+CL0721,27.0,12858.32,5.4,65936.09,36.0,24.0,Bueno,1.0,1.0,0.441,No,Permanente,Casado,Primaria,0
+CL0722,62.0,9788.08,6.1,87914.02,24.0,14.51,Regular,3.0,0.0,0.793,No,Independiente,Soltero,Secundaria,1
+CL0723,59.0,10878.93,1.4,99155.78,60.0,14.75,Sin historial,3.0,1.0,0.384,No,Permanente,Casado,Primaria,0
+CL0724,26.0,19052.26,1.9,103942.77,48.0,17.14,Regular,4.0,0.0,0.297,No,Independiente,Unión libre,Secundaria,0
+CL0725,56.0,5878.78,4.5,64906.38,48.0,19.35,Bueno,2.0,1.0,0.347,Sí,Público,Casado,Secundaria,0
+CL0726,,25935.68,4.7,112430.42,36.0,24.91,Regular,1.0,3.0,0.319,No,Permanente,Casado,Secundaria,1
+CL0727,53.0,28005.22,1.1,284420.64,,31.47,Bueno,1.0,0.0,0.651,No,Independiente,Divorciado,Posgrado,0
+CL0728,24.0,16113.61,4.3,61471.88,36.0,16.85,,0.0,1.0,0.298,No,Independiente,Unión libre,Universitaria,0
+CL0729,42.0,,3.6,53727.73,24.0,37.81,Bueno,4.0,1.0,0.597,Sí,Temporal,Unión libre,Universitaria,1
+CL0730,50.0,10694.62,7.0,74708.18,24.0,16.2,Sin historial,1.0,0.0,0.579,,Permanente,Unión libre,Universitaria,0
+CL0731,53.0,36447.28,4.7,336624.92,36.0,27.58,Bueno,1.0,0.0,0.533,No,Independiente,Casado,Posgrado,0
+CL0732,39.0,5500.0,,49169.94,6.0,36.15,Malo,2.0,1.0,1.2,No,Permanente,,Universitaria,2
+CL0733,62.0,15281.35,2.9,252553.8,6.0,33.65,Regular,3.0,1.0,1.2,No,Permanente,Divorciado,Secundaria,2
+CL0734,55.0,9667.51,1.5,95118.34,48.0,28.85,Regular,1.0,0.0,0.412,No,Independiente,Unión libre,Universitaria,1
+CL0735,30.0,28797.38,10.1,434724.74,6.0,30.6,Bueno,2.0,1.0,1.2,No,Temporal,Casado,Secundaria,2
+CL0736,51.0,12761.82,4.9,71599.4,36.0,15.49,Regular,2.0,0.0,0.349,,Permanente,Divorciado,Secundaria,0
+CL0737,53.0,23102.61,3.6,176349.72,36.0,12.25,Bueno,3.0,2.0,0.621,No,Público,Soltero,Secundaria,1
+CL0738,36.0,25248.68,1.9,80831.88,,23.29,Bueno,0.0,1.0,0.525,,Permanente,Soltero,Secundaria,0
+CL0739,54.0,50789.77,2.9,443494.48,48.0,14.33,Bueno,0.0,0.0,0.456,Sí,Temporal,Casado,Secundaria,0
+CL0740,61.0,16546.14,2.8,210122.71,12.0,21.3,,1.0,0.0,1.2,No,Independiente,Unión libre,Universitaria,2
+CL0741,,22750.68,1.4,350603.28,48.0,17.82,Regular,3.0,0.0,0.432,Sí,Permanente,Casado,Secundaria,0
+CL0742,,8174.26,0.4,90363.49,48.0,35.83,Bueno,4.0,0.0,0.653,No,Independiente,Casado,Secundaria,1
+CL0743,49.0,35605.43,2.7,435851.86,18.0,,Bueno,2.0,0.0,1.2,Sí,Independiente,Casado,Primaria,2
+CL0744,33.0,,6.3,58887.87,12.0,33.29,Sin historial,1.0,1.0,0.532,Sí,Temporal,Divorciado,Universitaria,1
+CL0745,56.0,13590.3,8.6,35270.86,24.0,30.56,Bueno,1.0,1.0,0.339,Sí,Temporal,Casado,Secundaria,0
+CL0746,37.0,18275.01,7.2,268039.76,24.0,16.01,Bueno,2.0,1.0,1.2,Sí,Público,Divorciado,Secundaria,2
+CL0747,44.0,7831.74,7.5,36594.68,18.0,13.26,Bueno,1.0,2.0,0.471,No,Público,Casado,Universitaria,0
+CL0748,35.0,20980.52,1.6,72565.59,60.0,29.0,Bueno,2.0,0.0,0.317,No,Permanente,Soltero,Universitaria,0
+CL0749,35.0,31496.52,4.5,500000.0,18.0,28.7,Regular,3.0,0.0,1.2,No,Permanente,Soltero,Secundaria,2
+CL0750,28.0,21734.14,5.5,378529.21,48.0,21.61,Bueno,1.0,1.0,0.429,No,Temporal,,Universitaria,0
+CL0751,64.0,7720.48,5.7,91565.79,12.0,24.29,Bueno,1.0,0.0,1.2,No,,Divorciado,Secundaria,1
+CL0752,27.0,17282.17,3.6,139263.12,60.0,24.72,Regular,0.0,1.0,0.388,No,Independiente,Casado,Posgrado,1
+CL0753,24.0,27823.66,4.2,426587.7,18.0,18.24,Bueno,1.0,0.0,1.2,No,Permanente,Unión libre,Universitaria,1
+CL0754,63.0,6585.54,7.1,34742.14,24.0,20.17,Sin historial,2.0,3.0,0.576,Sí,Público,,Universitaria,2
+CL0755,45.0,10243.56,5.3,,36.0,22.88,Sin historial,1.0,0.0,0.676,No,Permanente,Soltero,Primaria,1
+CL0756,40.0,,6.0,231061.35,12.0,27.68,Bueno,0.0,0.0,1.048,Sí,Permanente,Soltero,Universitaria,1
+CL0757,54.0,21462.84,2.6,356351.82,48.0,36.85,Bueno,0.0,0.0,0.57,Sí,Temporal,Divorciado,Secundaria,1
+CL0758,38.0,23204.71,5.8,387900.11,18.0,26.0,Bueno,0.0,0.0,1.2,No,Permanente,Unión libre,Secundaria,1
+CL0759,26.0,51443.95,4.1,500000.0,36.0,31.01,,2.0,2.0,0.642,Sí,Independiente,Unión libre,Universitaria,1
+CL0760,53.0,23938.18,6.6,90291.04,36.0,32.98,Regular,2.0,0.0,0.312,Sí,Permanente,Casado,Universitaria,0
+CL0761,28.0,26565.39,2.2,258085.01,36.0,14.95,Regular,2.0,0.0,0.573,No,Independiente,Divorciado,Secundaria,0
+CL0762,45.0,82161.0,6.3,486824.78,12.0,28.98,Bueno,,0.0,0.803,Sí,Público,Unión libre,Universitaria,0
+CL0763,63.0,16447.58,2.9,265770.7,12.0,24.53,Bueno,0.0,1.0,1.2,No,Permanente,Casado,Secundaria,2
+CL0764,63.0,11928.56,6.3,50272.26,12.0,26.88,Bueno,2.0,1.0,0.823,No,Temporal,Unión libre,Universitaria,1
+CL0765,37.0,23407.55,4.6,67155.43,24.0,13.0,Sin historial,0.0,0.0,0.359,No,Independiente,Soltero,Secundaria,0
+CL0766,56.0,23552.12,3.9,312556.99,12.0,35.56,Sin historial,4.0,1.0,1.2,No,Permanente,Soltero,Secundaria,2
+CL0767,48.0,13847.12,3.1,128121.55,60.0,36.77,Bueno,0.0,0.0,0.406,Sí,Independiente,Soltero,Universitaria,0
+CL0768,42.0,10485.07,3.6,161615.17,36.0,12.09,Regular,1.0,1.0,0.807,No,Temporal,Divorciado,Primaria,2
+CL0769,27.0,,2.7,210499.32,36.0,17.53,Bueno,0.0,0.0,0.39,No,Permanente,Unión libre,Universitaria,0
+CL0770,37.0,22143.29,3.0,328101.96,24.0,,Regular,3.0,0.0,0.966,No,Público,Soltero,Secundaria,1
+CL0771,50.0,12366.78,5.2,,18.0,32.31,Regular,0.0,0.0,,No,Permanente,Divorciado,Universitaria,0
+CL0772,65.0,30616.3,0.8,74983.0,36.0,27.55,Malo,4.0,1.0,0.137,No,Permanente,Divorciado,Primaria,1
+CL0773,21.0,17422.12,6.2,163437.81,,16.61,Bueno,0.0,2.0,0.668,No,Permanente,Casado,Universitaria,1
+CL0774,53.0,16097.85,6.3,89192.72,24.0,,Bueno,3.0,0.0,0.506,No,Independiente,Soltero,Universitaria,0
+CL0775,59.0,25204.46,3.1,289838.67,24.0,21.19,Sin historial,2.0,0.0,0.801,Sí,Público,Casado,Universitaria,1
+CL0776,63.0,9090.55,4.2,21936.15,36.0,23.98,Bueno,1.0,0.0,0.298,No,Permanente,Unión libre,Secundaria,0
+CL0777,40.0,22459.55,1.7,57636.43,60.0,22.07,Bueno,1.0,0.0,0.226,No,Permanente,Unión libre,Universitaria,0
+CL0778,26.0,52979.01,5.0,500000.0,18.0,25.56,Regular,1.0,1.0,0.897,No,Permanente,Casado,Universitaria,1
+CL0779,33.0,23906.93,1.9,128204.32,24.0,24.48,Regular,3.0,0.0,0.509,No,Independiente,Soltero,Primaria,1
+CL0780,59.0,15042.12,0.1,188066.72,12.0,19.14,Regular,3.0,2.0,1.2,Sí,Permanente,Unión libre,Universitaria,2
+CL0781,,13997.28,8.3,195944.49,24.0,23.04,Regular,0.0,0.0,1.2,No,Permanente,Unión libre,Universitaria,2
+CL0782,49.0,14762.41,1.6,43538.76,36.0,35.62,Regular,1.0,1.0,0.267,No,Permanente,Casado,Universitaria,1
+CL0783,26.0,,3.6,230320.83,12.0,25.08,Bueno,1.0,1.0,1.2,No,Temporal,Unión libre,Secundaria,2
+CL0784,,15028.93,4.4,94603.2,36.0,35.83,Regular,0.0,1.0,0.47,Sí,Independiente,Unión libre,Secundaria,1
+CL0785,42.0,30622.71,5.2,252108.67,24.0,26.3,Regular,2.0,0.0,0.46,No,Temporal,Unión libre,Posgrado,1
+CL0786,47.0,7131.39,3.8,24148.51,12.0,31.99,Malo,1.0,0.0,0.447,Sí,Permanente,Soltero,Universitaria,2
+CL0787,22.0,29721.5,4.6,458248.46,60.0,19.63,Bueno,1.0,1.0,0.326,No,Temporal,Casado,Secundaria,0
+CL0788,51.0,15013.4,3.1,164721.93,24.0,32.55,Bueno,3.0,3.0,0.611,No,Temporal,Casado,Posgrado,2
+CL0789,45.0,22761.99,1.0,229318.96,48.0,18.87,Malo,2.0,0.0,0.333,No,Temporal,Divorciado,Secundaria,1
+CL0790,21.0,9953.53,,174155.69,24.0,12.51,Bueno,3.0,0.0,0.931,Sí,Permanente,Divorciado,Secundaria,1
+CL0791,25.0,38417.68,5.7,282450.32,60.0,16.18,,0.0,1.0,0.308,Sí,Permanente,Divorciado,Universitaria,0
+CL0792,41.0,36703.42,1.7,500000.0,18.0,12.56,Malo,4.0,0.0,1.2,No,Temporal,Casado,Universitaria,2
+CL0793,53.0,31360.39,4.4,423835.86,24.0,36.62,Regular,2.0,1.0,1.2,No,Permanente,Casado,Posgrado,2
+CL0794,58.0,8041.82,11.6,135556.54,48.0,38.0,Bueno,2.0,0.0,0.72,Sí,Independiente,Casado,Universitaria,1
+CL0795,40.0,29188.87,3.5,,24.0,31.82,Bueno,0.0,1.0,1.2,No,Permanente,Divorciado,Secundaria,2
+CL0796,34.0,23114.06,3.7,412735.68,24.0,14.81,Bueno,4.0,1.0,0.953,Sí,Permanente,Unión libre,Secundaria,1
+CL0797,64.0,7651.27,,31422.45,60.0,35.37,Malo,2.0,1.0,0.294,No,Independiente,Unión libre,Primaria,2
+CL0798,41.0,18254.42,1.5,269001.92,36.0,31.34,Regular,3.0,1.0,0.771,No,Permanente,Casado,Universitaria,2
+CL0799,35.0,22607.12,2.0,336211.05,36.0,20.64,Bueno,2.0,1.0,0.986,Sí,Permanente,Unión libre,Secundaria,1
+CL0800,40.0,,5.6,309210.48,36.0,25.06,Bueno,3.0,2.0,0.863,No,Independiente,Divorciado,Secundaria,2
+CL0801,21.0,20394.48,1.8,131784.55,48.0,29.21,Bueno,2.0,0.0,0.322,No,Temporal,Unión libre,Secundaria,0
+CL0802,34.0,21713.8,0.6,378740.18,48.0,12.63,Bueno,4.0,0.0,0.719,No,Público,Casado,Secundaria,0
+CL0803,44.0,41606.52,4.9,219297.74,36.0,25.04,Bueno,1.0,1.0,0.334,No,Permanente,Divorciado,Secundaria,0
+CL0804,62.0,36309.86,2.1,362851.91,18.0,31.04,Regular,1.0,2.0,1.125,No,Público,Divorciado,Universitaria,2
+CL0805,54.0,5500.0,0.9,56890.87,6.0,16.89,Bueno,2.0,1.0,1.2,No,Independiente,Divorciado,Primaria,2
+CL0806,56.0,15536.3,6.0,71300.27,36.0,23.54,Bueno,2.0,1.0,0.315,No,Permanente,Divorciado,Posgrado,0
+CL0807,45.0,16898.29,2.8,229148.61,48.0,25.85,Bueno,2.0,1.0,0.716,No,Temporal,Casado,,1
+CL0808,25.0,7057.68,5.3,24150.5,24.0,31.12,Bueno,2.0,0.0,0.248,Sí,Independiente,Casado,Primaria,0
+CL0809,38.0,19483.57,0.9,255031.45,12.0,37.08,Bueno,2.0,0.0,1.2,No,,Soltero,Universitaria,2
+CL0810,65.0,36766.51,0.4,500000.0,18.0,34.06,Bueno,3.0,1.0,0.79,No,Permanente,Casado,Secundaria,1
+CL0811,22.0,10177.29,4.1,77249.12,36.0,28.16,Bueno,1.0,0.0,0.518,Sí,Público,Unión libre,Primaria,0
+CL0812,60.0,22260.0,1.5,297187.32,48.0,27.17,Bueno,3.0,0.0,0.401,No,Independiente,Unión libre,Secundaria,0
+CL0813,51.0,11179.34,4.1,50400.76,12.0,,Regular,0.0,0.0,0.626,Sí,Público,Soltero,Universitaria,1
+CL0814,33.0,12784.32,4.1,198606.76,36.0,26.17,Bueno,2.0,4.0,0.644,No,Independiente,Divorciado,Universitaria,2
+CL0815,56.0,41693.17,3.8,500000.0,48.0,13.54,Malo,4.0,0.0,0.624,No,Independiente,Soltero,Secundaria,1
+CL0816,58.0,13726.99,7.5,60990.38,60.0,30.16,Regular,1.0,1.0,0.302,No,Independiente,Soltero,Universitaria,1
+CL0817,22.0,23854.85,,311776.96,12.0,30.62,Bueno,1.0,0.0,0.992,No,Independiente,Unión libre,,1
+CL0818,25.0,6610.11,4.9,66717.81,60.0,25.32,Bueno,1.0,1.0,0.314,Sí,Público,Soltero,Universitaria,0
+CL0819,50.0,51523.88,11.6,500000.0,36.0,34.63,Bueno,2.0,0.0,0.626,No,,Divorciado,Secundaria,0
+CL0820,65.0,25770.48,2.9,342846.23,48.0,29.48,Bueno,1.0,0.0,,No,Permanente,Soltero,Universitaria,0
+CL0821,22.0,16733.22,1.2,164317.68,12.0,21.43,Regular,0.0,2.0,0.812,Sí,Temporal,Soltero,Universitaria,2
+CL0822,50.0,25389.13,2.2,294646.5,,12.51,Bueno,4.0,2.0,,No,Permanente,Divorciado,Secundaria,1
+CL0823,27.0,8519.61,3.0,48514.21,36.0,13.54,Malo,1.0,1.0,0.387,,Público,Casado,Universitaria,2
+CL0824,50.0,35451.4,12.2,285600.22,24.0,21.15,Regular,2.0,1.0,0.754,No,Independiente,Unión libre,Secundaria,1
+CL0825,49.0,15480.47,3.9,245270.18,24.0,24.01,Regular,2.0,0.0,0.98,No,Temporal,Unión libre,Universitaria,2
+CL0826,25.0,16535.88,7.6,62149.12,36.0,16.34,Regular,0.0,1.0,0.242,No,Permanente,Soltero,Universitaria,0
+CL0827,51.0,,2.7,163206.28,36.0,16.92,Regular,0.0,0.0,0.806,No,Temporal,Unión libre,Secundaria,2
+CL0828,61.0,13442.38,2.4,66520.87,6.0,17.99,Sin historial,5.0,1.0,1.2,No,Permanente,Unión libre,Secundaria,2
+CL0829,59.0,27108.29,0.9,421388.43,24.0,32.29,Sin historial,2.0,0.0,1.184,No,Independiente,Soltero,Universitaria,2
+CL0830,22.0,21296.01,11.9,239893.23,18.0,32.05,Bueno,0.0,0.0,1.2,No,,Divorciado,Universitaria,2
+CL0831,32.0,26475.83,9.3,223688.48,60.0,21.96,Bueno,3.0,0.0,0.479,No,Temporal,Divorciado,Universitaria,0
+CL0832,31.0,18410.73,4.4,110412.73,60.0,16.48,Bueno,2.0,,0.217,No,Permanente,Divorciado,Universitaria,0
+CL0833,41.0,24533.28,3.1,220542.29,18.0,14.88,Bueno,0.0,1.0,0.951,Sí,Temporal,Soltero,Secundaria,2
+CL0834,27.0,14693.48,4.0,254517.48,12.0,14.27,Regular,2.0,1.0,1.2,Sí,Temporal,Soltero,Secundaria,2
+CL0835,59.0,63062.31,1.2,500000.0,18.0,22.17,Bueno,,1.0,0.515,No,Independiente,Divorciado,Universitaria,0
+CL0836,55.0,7810.03,5.2,74287.7,24.0,13.18,Regular,1.0,0.0,0.412,Sí,,Casado,Secundaria,0
+CL0837,57.0,37013.63,8.8,500000.0,48.0,,Regular,3.0,0.0,0.386,No,Independiente,Unión libre,Universitaria,0
+CL0838,29.0,39256.61,9.1,316594.87,36.0,37.0,Bueno,1.0,0.0,0.682,No,,Casado,Secundaria,0
+CL0839,21.0,11577.73,0.9,102333.05,12.0,25.2,Regular,1.0,0.0,0.912,No,Permanente,Soltero,Primaria,2
+CL0840,61.0,63046.42,7.6,465986.41,6.0,33.39,,1.0,1.0,1.2,No,Público,Unión libre,Universitaria,1
+CL0841,34.0,31985.75,1.2,141208.01,18.0,15.36,Malo,3.0,0.0,0.617,No,Público,Soltero,Universitaria,1
+CL0842,50.0,31560.21,0.4,423567.92,48.0,18.97,Regular,2.0,1.0,0.521,No,Permanente,Soltero,Universitaria,1
+CL0843,61.0,18787.33,7.8,300005.38,36.0,36.61,Bueno,4.0,1.0,0.777,No,Independiente,Unión libre,Secundaria,1
+CL0844,22.0,16416.65,2.5,270702.06,36.0,21.97,Regular,1.0,4.0,0.902,No,Permanente,Soltero,Universitaria,2
+CL0845,21.0,,7.1,265329.04,24.0,28.86,Bueno,,1.0,0.982,Sí,Permanente,,Secundaria,1
+CL0846,21.0,22932.67,6.7,211635.08,60.0,37.38,Regular,2.0,0.0,0.515,Sí,Público,Divorciado,Universitaria,0
+CL0847,28.0,39981.75,6.1,261682.92,24.0,26.32,,1.0,1.0,0.399,No,Público,Unión libre,Universitaria,0
+CL0848,23.0,20440.0,4.0,249506.58,48.0,19.94,Bueno,0.0,0.0,0.741,Sí,Público,Unión libre,Secundaria,0
+CL0849,57.0,11206.31,1.3,193592.13,48.0,25.83,Regular,3.0,1.0,,No,,Soltero,Universitaria,1
+CL0850,48.0,29113.61,3.0,396900.32,24.0,13.42,Malo,1.0,0.0,0.641,No,Temporal,Soltero,Universitaria,2
+CL0851,65.0,30704.33,9.2,304512.56,,14.92,Regular,2.0,0.0,0.336,,Público,Casado,,0
+CL0852,,26518.26,7.2,345292.6,18.0,12.19,Regular,2.0,2.0,1.192,No,Independiente,Casado,Universitaria,2
+CL0853,64.0,27876.81,3.1,400327.9,36.0,34.99,Regular,0.0,1.0,0.69,Sí,Temporal,Casado,Primaria,2
+CL0854,31.0,15938.86,3.1,266311.38,12.0,29.45,Bueno,5.0,1.0,1.2,No,Temporal,Soltero,Universitaria,2
+CL0855,,11098.69,5.8,157728.5,24.0,19.76,Malo,3.0,1.0,1.2,No,Permanente,Divorciado,Secundaria,2
+CL0856,59.0,11476.07,4.2,102493.34,18.0,17.75,Malo,1.0,0.0,0.88,Sí,Independiente,Casado,Secundaria,2
+CL0857,32.0,7525.26,3.3,47993.88,12.0,29.76,Bueno,2.0,1.0,1.2,Sí,Independiente,Divorciado,Universitaria,2
+CL0858,23.0,21075.1,5.4,210711.1,6.0,35.91,Bueno,1.0,0.0,1.2,No,Permanente,Casado,Secundaria,1
+CL0859,51.0,17670.1,5.3,128123.19,24.0,19.78,Bueno,2.0,0.0,0.389,Sí,Permanente,Casado,Posgrado,0
+CL0860,57.0,14523.64,2.3,248125.26,36.0,20.36,Bueno,0.0,,0.835,No,Temporal,Soltero,Secundaria,1
+CL0861,64.0,5500.0,4.8,55700.99,24.0,34.21,Bueno,1.0,1.0,0.675,No,Temporal,Unión libre,Secundaria,1
+CL0862,62.0,9316.12,5.1,88995.98,24.0,,Bueno,1.0,1.0,0.578,Sí,,Soltero,Primaria,1
+CL0863,26.0,34268.72,3.8,,,35.76,Regular,1.0,0.0,0.249,No,Permanente,Unión libre,Primaria,0
+CL0864,55.0,12835.65,2.1,156986.57,60.0,19.62,,1.0,0.0,0.302,Sí,Independiente,Divorciado,Primaria,0
+CL0865,59.0,22558.14,2.9,232818.51,12.0,,Bueno,0.0,0.0,1.2,No,Permanente,Casado,Primaria,1
+CL0866,52.0,8609.74,1.7,34996.72,24.0,23.44,Regular,5.0,1.0,0.389,No,Independiente,Divorciado,Secundaria,1
+CL0867,57.0,40815.37,4.9,,36.0,19.69,Bueno,0.0,1.0,0.873,Sí,Temporal,Unión libre,Secundaria,1
+CL0868,58.0,17091.06,0.9,132356.68,36.0,34.98,,0.0,0.0,0.366,No,Temporal,Soltero,Secundaria,0
+CL0869,41.0,21699.58,9.8,193587.48,24.0,12.95,Malo,1.0,,0.711,,Temporal,Soltero,Secundaria,2
+CL0870,22.0,66483.22,,351740.97,36.0,28.48,Sin historial,2.0,0.0,0.392,No,Independiente,Unión libre,Primaria,0
+CL0871,41.0,42598.23,5.2,462377.01,12.0,35.56,Regular,0.0,,1.2,Sí,Temporal,Unión libre,Primaria,2
+CL0872,30.0,15629.49,6.9,206823.18,24.0,37.39,Bueno,2.0,1.0,1.2,,Temporal,Soltero,Secundaria,2
+CL0873,26.0,13349.78,6.6,214913.37,36.0,28.9,Bueno,2.0,1.0,0.957,No,Temporal,Unión libre,Secundaria,2
+CL0874,26.0,15467.19,4.2,43705.99,36.0,36.7,Sin historial,0.0,1.0,0.153,No,Temporal,Divorciado,Secundaria,1
+CL0875,52.0,24488.77,3.3,430348.76,48.0,13.97,Regular,5.0,0.0,0.695,No,Temporal,Soltero,Secundaria,1
+CL0876,43.0,17459.74,,231535.08,6.0,21.34,Regular,1.0,1.0,1.2,Sí,Temporal,Divorciado,Universitaria,2
+CL0877,45.0,14885.48,10.1,97481.72,12.0,12.23,Regular,,1.0,0.543,Sí,Temporal,Unión libre,Secundaria,1
+CL0878,54.0,41459.64,2.0,218558.48,6.0,37.51,Bueno,0.0,1.0,1.2,No,Permanente,Unión libre,Secundaria,2
+CL0879,45.0,17373.66,2.0,117053.41,12.0,,Bueno,2.0,1.0,0.851,Sí,Independiente,Soltero,Universitaria,2
+CL0880,49.0,65532.4,7.3,500000.0,6.0,12.73,Malo,3.0,,1.2,No,Permanente,Unión libre,Secundaria,2
+CL0881,24.0,19446.73,6.9,129558.84,36.0,12.47,Malo,0.0,,0.483,No,Público,Casado,Primaria,1
+CL0882,59.0,49387.43,,464495.6,36.0,21.54,Bueno,0.0,0.0,0.465,Sí,Independiente,Casado,Universitaria,0
+CL0883,41.0,22517.58,5.6,299299.37,36.0,18.72,Regular,1.0,0.0,0.933,No,,Divorciado,Universitaria,1
+CL0884,27.0,31418.57,6.1,500000.0,24.0,34.02,Bueno,0.0,0.0,1.154,Sí,Independiente,Soltero,Posgrado,1
+CL0885,57.0,12419.09,1.2,155699.85,6.0,16.17,Sin historial,5.0,1.0,1.2,No,Permanente,Soltero,Posgrado,2
+CL0886,54.0,11567.54,8.9,162521.01,36.0,32.56,Bueno,2.0,2.0,0.829,Sí,Público,Casado,Universitaria,2
+CL0887,23.0,23821.99,6.1,113707.81,12.0,26.42,Regular,2.0,1.0,0.564,No,Público,Unión libre,Universitaria,1
+CL0888,29.0,31863.94,5.2,500000.0,,21.81,Bueno,4.0,1.0,0.556,No,Independiente,Soltero,Secundaria,0
+CL0889,21.0,18914.18,6.1,,6.0,15.79,Regular,3.0,2.0,1.2,Sí,Temporal,Divorciado,Universitaria,2
+CL0890,33.0,9118.04,4.8,36965.0,36.0,37.94,Regular,3.0,2.0,0.288,No,Público,Unión libre,Universitaria,1
+CL0891,25.0,8755.03,3.6,154262.83,48.0,28.07,Bueno,1.0,1.0,0.56,No,Independiente,Divorciado,Secundaria,1
+CL0892,52.0,8438.85,,44103.45,36.0,23.42,Malo,1.0,0.0,0.528,No,Público,Casado,Primaria,2
+CL0893,44.0,6997.68,1.1,29295.31,36.0,21.65,Malo,1.0,0.0,0.386,Sí,Permanente,,Universitaria,1
+CL0894,65.0,19648.24,12.6,236099.82,36.0,35.55,Malo,1.0,0.0,0.686,Sí,Público,Soltero,Secundaria,2
+CL0895,54.0,34348.04,3.6,243933.27,12.0,,Bueno,1.0,1.0,0.993,No,Independiente,Unión libre,Universitaria,1
+CL0896,48.0,18364.0,12.5,75909.2,36.0,33.09,Regular,0.0,2.0,0.416,No,Permanente,Unión libre,Secundaria,1
+CL0897,43.0,5500.0,4.3,63898.66,48.0,28.02,Regular,1.0,0.0,0.583,No,Público,Unión libre,Universitaria,1
+CL0898,23.0,16657.37,2.4,,60.0,35.09,Regular,1.0,0.0,0.536,No,Independiente,Divorciado,,1
+CL0899,24.0,16915.52,8.8,248508.85,24.0,19.78,Bueno,1.0,0.0,0.912,No,Público,Divorciado,Universitaria,0
+CL0900,48.0,58590.35,5.1,262965.3,24.0,30.3,Regular,0.0,0.0,0.395,Sí,Permanente,Unión libre,Secundaria,0
+CL0901,21.0,,,90560.02,48.0,22.52,Bueno,1.0,0.0,0.433,No,Temporal,Soltero,Secundaria,0
+CL0902,22.0,14922.92,2.4,224125.16,36.0,27.6,Bueno,1.0,0.0,0.778,No,,Unión libre,Secundaria,1
+CL0903,30.0,,9.0,216397.95,18.0,37.95,Bueno,2.0,0.0,0.473,No,,Divorciado,Secundaria,0
+CL0904,60.0,23694.88,9.3,126125.86,12.0,37.6,Bueno,2.0,,0.596,No,Independiente,Divorciado,Secundaria,1
+CL0905,41.0,25218.88,,51410.76,12.0,25.33,,1.0,0.0,,No,Independiente,Divorciado,Universitaria,0
+CL0906,52.0,19703.42,9.4,204800.23,24.0,26.92,Bueno,0.0,1.0,0.741,No,Permanente,Soltero,Secundaria,1
+CL0907,39.0,,3.6,,12.0,35.33,Malo,1.0,2.0,0.858,No,Independiente,Casado,Universitaria,2
+CL0908,28.0,28373.51,2.0,385535.88,6.0,37.63,Regular,0.0,3.0,1.2,Sí,Permanente,Unión libre,Universitaria,2
+CL0909,37.0,,2.6,206182.19,12.0,32.24,Bueno,1.0,0.0,1.2,No,,Soltero,Primaria,2
+CL0910,25.0,29985.17,4.1,160123.44,60.0,13.69,Malo,5.0,0.0,0.223,No,,Casado,Universitaria,0
+CL0911,55.0,8693.88,6.6,107678.5,12.0,20.39,,1.0,1.0,,No,Temporal,Soltero,Universitaria,2
+CL0912,29.0,22161.87,2.1,119438.1,12.0,35.31,Malo,1.0,0.0,0.508,No,Temporal,Soltero,Universitaria,2
+CL0913,37.0,20411.09,3.1,46702.81,24.0,31.98,Malo,2.0,0.0,0.355,Sí,Permanente,Soltero,Universitaria,1
+CL0914,65.0,13181.44,2.3,186344.27,18.0,31.3,Sin historial,2.0,0.0,1.012,No,Permanente,Divorciado,Universitaria,2
+CL0915,47.0,18270.61,7.4,163413.7,60.0,29.37,Regular,0.0,0.0,0.335,,Público,Divorciado,Posgrado,0
+CL0916,41.0,13136.22,12.4,225267.65,60.0,22.8,Sin historial,0.0,0.0,0.374,Sí,Permanente,Casado,Secundaria,0
+CL0917,45.0,10260.84,1.7,108237.23,24.0,22.48,Sin historial,4.0,1.0,0.723,No,Permanente,Soltero,Primaria,1
+CL0918,56.0,15230.24,5.7,,24.0,33.03,Bueno,0.0,,0.487,No,Permanente,Casado,Universitaria,0
+CL0919,32.0,10080.24,8.0,92701.83,24.0,19.64,Malo,2.0,0.0,0.475,Sí,Independiente,Casado,Secundaria,1
+CL0920,49.0,22094.07,3.4,115911.43,6.0,29.81,Malo,3.0,1.0,1.2,No,Independiente,Soltero,Universitaria,2
+CL0921,60.0,9827.88,1.2,157722.42,18.0,30.88,Regular,1.0,3.0,1.2,Sí,Permanente,Unión libre,Secundaria,2
+CL0922,46.0,27367.55,8.7,357268.34,12.0,33.96,Malo,2.0,1.0,1.2,No,Permanente,Divorciado,Secundaria,2
+CL0923,41.0,9659.65,1.1,72059.26,12.0,20.32,Bueno,0.0,1.0,0.884,No,Permanente,Divorciado,Universitaria,1
+CL0924,27.0,13548.94,10.4,,36.0,31.29,,1.0,1.0,0.764,No,Permanente,Divorciado,Secundaria,1
+CL0925,32.0,13121.33,2.2,166794.19,12.0,14.77,Regular,1.0,0.0,1.2,Sí,Permanente,Divorciado,Secundaria,2
+CL0926,63.0,38344.13,1.0,500000.0,12.0,15.59,Regular,5.0,0.0,1.2,No,Independiente,Soltero,Universitaria,2
+CL0927,45.0,22185.31,2.8,72820.07,24.0,22.85,Malo,1.0,1.0,0.344,No,Temporal,Unión libre,Universitaria,2
+CL0928,34.0,16466.32,3.9,38865.48,24.0,13.44,Malo,0.0,0.0,0.201,No,Permanente,Unión libre,Universitaria,1
+CL0929,39.0,24338.67,4.5,93247.36,12.0,36.64,Regular,4.0,1.0,0.53,No,Independiente,Soltero,Secundaria,1
+CL0930,47.0,,6.1,48301.83,6.0,35.45,Sin historial,0.0,1.0,1.2,Sí,Independiente,Soltero,Universitaria,2
+CL0931,45.0,18066.28,4.8,171039.0,12.0,,Bueno,3.0,0.0,0.742,No,Permanente,Unión libre,Universitaria,0
+CL0932,52.0,55501.14,11.8,232182.7,18.0,33.8,Sin historial,2.0,1.0,0.44,Sí,Permanente,Unión libre,Universitaria,0
+CL0933,32.0,19896.85,3.7,170684.14,48.0,25.23,Bueno,2.0,1.0,0.421,No,Independiente,Soltero,Primaria,0
+CL0934,50.0,19204.08,4.9,174103.51,60.0,30.25,Regular,3.0,1.0,0.295,No,Permanente,Casado,Secundaria,0
+CL0935,40.0,25009.14,4.7,93670.22,24.0,35.06,Bueno,2.0,0.0,0.444,No,Independiente,Soltero,Secundaria,0
+CL0936,63.0,30275.95,0.9,500000.0,24.0,27.0,Regular,0.0,1.0,1.082,No,Independiente,Soltero,Universitaria,2
+CL0937,28.0,6166.7,1.5,71449.45,36.0,15.02,Bueno,5.0,1.0,0.504,No,Público,Unión libre,Primaria,0
+CL0938,27.0,7333.78,4.1,60258.51,36.0,12.07,Bueno,4.0,0.0,0.436,No,Permanente,Unión libre,Secundaria,0
+CL0939,41.0,20768.37,5.4,209978.92,12.0,24.92,Regular,4.0,0.0,1.174,No,Permanente,Divorciado,Universitaria,2
+CL0940,43.0,12485.76,0.6,87739.43,12.0,36.68,Regular,2.0,,0.835,Sí,Público,Divorciado,Secundaria,2
+CL0941,52.0,38068.4,12.1,500000.0,24.0,26.89,Bueno,2.0,0.0,1.012,No,Temporal,Soltero,Secundaria,1
+CL0942,39.0,15555.66,5.7,174227.14,36.0,21.7,Regular,2.0,0.0,0.601,No,Permanente,Casado,,1
+CL0943,62.0,6383.9,4.0,63317.65,12.0,12.8,Bueno,0.0,0.0,1.2,No,Temporal,Divorciado,Universitaria,2
+CL0944,42.0,9210.67,5.5,152659.18,18.0,35.79,Bueno,1.0,0.0,1.2,Sí,Permanente,Soltero,Universitaria,2
+CL0945,26.0,5500.0,2.6,84742.21,24.0,20.51,Bueno,2.0,0.0,1.2,No,Independiente,Divorciado,Universitaria,2
+CL0946,26.0,16264.77,4.5,,18.0,30.32,Regular,2.0,1.0,1.133,No,Público,Divorciado,Posgrado,2
+CL0947,64.0,16679.15,5.0,93565.82,24.0,30.05,Regular,1.0,0.0,0.445,Sí,Independiente,Soltero,Universitaria,0
+CL0948,27.0,14648.18,8.8,65183.96,36.0,18.6,Regular,1.0,0.0,0.332,No,Temporal,Soltero,Secundaria,0
+CL0949,63.0,33486.9,3.5,436720.89,36.0,13.66,Malo,2.0,0.0,0.459,No,Público,Unión libre,Universitaria,1
+CL0950,33.0,35764.53,1.2,339701.38,18.0,22.01,Regular,1.0,0.0,1.011,Sí,Independiente,,Posgrado,2
+CL0951,25.0,16845.05,2.0,217964.9,12.0,20.25,Malo,4.0,1.0,1.2,Sí,Permanente,Divorciado,,2
+CL0952,34.0,5718.4,3.3,81029.93,48.0,30.21,Sin historial,2.0,,0.595,No,Independiente,Unión libre,Universitaria,1
+CL0953,48.0,25978.66,1.3,174706.91,24.0,33.31,Bueno,0.0,,0.825,Sí,Permanente,Unión libre,Secundaria,2
+CL0954,40.0,25108.81,1.8,164573.36,12.0,17.78,Bueno,0.0,1.0,0.734,No,Permanente,Soltero,Universitaria,1
+CL0955,56.0,21931.77,2.0,216100.42,,25.73,Bueno,2.0,3.0,1.014,No,Independiente,,Universitaria,2
+CL0956,48.0,31740.22,3.1,202400.69,48.0,13.06,Regular,1.0,1.0,0.372,No,,Soltero,Posgrado,0
+CL0957,39.0,9748.52,5.6,123579.3,48.0,17.57,Regular,,2.0,0.398,No,Permanente,Soltero,Universitaria,1
+CL0958,49.0,55845.35,3.0,500000.0,48.0,31.81,Bueno,0.0,1.0,0.63,Sí,Independiente,Soltero,Primaria,0
+CL0959,64.0,10914.43,5.9,104261.44,36.0,32.63,Malo,0.0,,0.406,No,Permanente,Divorciado,Secundaria,1
+CL0960,39.0,27933.97,4.0,379365.56,24.0,32.19,Sin historial,1.0,0.0,1.2,Sí,Temporal,Soltero,Universitaria,2
+CL0961,27.0,7313.56,,74356.97,24.0,15.7,Bueno,2.0,2.0,0.912,No,Permanente,Unión libre,Secundaria,2
+CL0962,39.0,11090.9,5.1,148684.02,12.0,26.33,Bueno,5.0,,1.2,No,Independiente,Unión libre,Primaria,2
+CL0963,58.0,42596.56,4.6,238519.1,36.0,22.99,Bueno,3.0,0.0,0.548,No,Público,Soltero,Universitaria,0
+CL0964,30.0,16027.02,6.0,221517.28,36.0,37.78,Bueno,1.0,2.0,0.725,Sí,Permanente,Divorciado,Secundaria,1
+CL0965,63.0,29362.79,6.8,394694.16,12.0,29.01,Malo,3.0,2.0,1.2,No,Independiente,Unión libre,Primaria,2
+CL0966,47.0,21075.18,9.0,132050.57,48.0,36.32,Regular,0.0,1.0,0.448,Sí,Permanente,Soltero,Secundaria,1
+CL0967,,17462.29,5.7,190261.01,24.0,15.78,Bueno,2.0,0.0,0.887,Sí,Permanente,Soltero,Secundaria,0
+CL0968,35.0,39169.11,4.4,500000.0,6.0,23.72,,4.0,0.0,1.2,No,Permanente,Unión libre,Universitaria,1
+CL0969,62.0,16242.13,6.0,97328.73,24.0,32.06,Bueno,1.0,0.0,0.496,No,Permanente,Unión libre,Secundaria,0
+CL0970,22.0,6947.38,2.8,95704.86,48.0,21.56,Bueno,4.0,0.0,0.34,No,Permanente,Casado,Secundaria,0
+CL0971,34.0,11893.46,2.6,205322.36,60.0,28.45,Bueno,1.0,1.0,0.512,No,Independiente,Casado,Universitaria,1
+CL0972,39.0,25051.31,9.7,397310.54,24.0,25.3,Regular,0.0,0.0,1.181,No,Independiente,Soltero,Secundaria,2
+CL0973,42.0,22995.55,2.6,193721.9,60.0,37.79,Regular,2.0,1.0,0.256,Sí,,Soltero,Universitaria,0
+CL0974,42.0,7813.78,2.0,91540.96,48.0,16.52,Malo,,1.0,0.515,No,Público,Unión libre,Secundaria,2
+CL0975,27.0,12420.92,5.7,221941.0,48.0,36.32,Bueno,1.0,0.0,0.873,Sí,Temporal,Casado,Secundaria,1
+CL0976,31.0,13434.47,2.8,149055.43,48.0,22.44,Regular,3.0,3.0,0.468,No,Permanente,Casado,Universitaria,2
+CL0977,25.0,15131.25,6.8,58110.68,24.0,24.17,Bueno,0.0,0.0,0.564,No,Permanente,Casado,Universitaria,0
+CL0978,46.0,8679.97,8.5,23669.34,48.0,25.74,Bueno,2.0,1.0,0.27,No,Temporal,Unión libre,Posgrado,0
+CL0979,36.0,13094.16,2.3,191764.39,,18.9,Malo,2.0,0.0,1.061,No,Público,Casado,Secundaria,2
+CL0980,46.0,12391.8,6.2,108775.88,36.0,37.06,Regular,0.0,0.0,0.581,No,Permanente,Casado,Primaria,1
+CL0981,47.0,28278.85,2.5,168231.06,12.0,,Bueno,2.0,1.0,0.724,Sí,Permanente,Casado,,1
+CL0982,52.0,28869.55,3.4,218333.26,36.0,37.3,Regular,2.0,0.0,0.65,No,Temporal,Unión libre,Secundaria,1
+CL0983,45.0,17074.31,4.9,241054.53,60.0,37.92,Regular,2.0,0.0,0.309,No,Público,Soltero,Secundaria,0
+CL0984,50.0,14911.74,2.6,140825.84,24.0,29.41,Sin historial,1.0,1.0,0.574,No,,,Universitaria,1
+CL0985,47.0,19979.95,4.6,317601.12,60.0,23.74,Regular,0.0,1.0,0.565,Sí,,Unión libre,Universitaria,1
+CL0986,50.0,11806.55,3.6,162444.07,24.0,34.12,Bueno,4.0,1.0,1.16,No,Temporal,Soltero,Secundaria,2
+CL0987,48.0,,6.9,173125.33,12.0,12.62,Regular,2.0,1.0,1.2,No,Permanente,,Secundaria,2
+CL0988,35.0,11030.33,6.9,178868.5,12.0,33.69,Bueno,3.0,0.0,1.2,No,Temporal,Divorciado,Primaria,2
+CL0989,32.0,13047.85,,79236.4,48.0,24.93,Bueno,2.0,0.0,0.416,No,Independiente,,Secundaria,0
+CL0990,56.0,9755.78,5.0,122385.75,36.0,29.5,Regular,3.0,0.0,0.525,No,Independiente,Soltero,Universitaria,1
+CL0991,36.0,20224.68,7.6,47096.98,24.0,21.73,Regular,0.0,0.0,0.289,No,Temporal,Soltero,Universitaria,0
+CL0992,45.0,,1.8,493513.11,36.0,21.58,Bueno,1.0,0.0,0.793,Sí,Permanente,Soltero,Secundaria,0
+CL0993,,7728.13,3.5,47729.69,24.0,12.82,Malo,2.0,1.0,0.384,No,Permanente,Unión libre,Secundaria,2
+CL0994,40.0,18757.46,4.9,237032.8,24.0,23.02,Regular,0.0,0.0,1.049,No,Permanente,Soltero,Secundaria,2
+CL0995,44.0,16392.21,1.7,255496.49,48.0,22.62,Regular,0.0,0.0,0.452,No,Permanente,Casado,Secundaria,0
+CL0996,49.0,22322.62,2.9,,36.0,17.84,Bueno,2.0,0.0,0.249,No,Permanente,Divorciado,Posgrado,0
+CL0997,44.0,18368.82,11.0,285930.33,48.0,18.43,Bueno,3.0,0.0,0.38,Sí,Independiente,Unión libre,,0
+CL0998,37.0,8316.91,2.6,18263.36,36.0,27.19,Bueno,2.0,0.0,0.204,No,Independiente,Unión libre,Universitaria,0
+CL0999,64.0,9239.21,2.8,83814.73,60.0,20.26,Bueno,0.0,,0.539,No,Independiente,Soltero,Universitaria,0
+CL1000,44.0,18801.82,5.7,179606.3,18.0,33.59,Bueno,5.0,0.0,1.157,No,Independiente,Divorciado,Primaria,2
+CL1001,57.0,32576.8,1.5,260140.45,18.0,14.9,Bueno,0.0,3.0,0.897,Sí,Público,Soltero,Universitaria,2
+CL1002,54.0,5500.0,3.6,62601.86,12.0,27.02,Bueno,1.0,1.0,1.2,No,Público,Unión libre,Universitaria,2
+CL1003,46.0,,,,36.0,16.16,Bueno,5.0,0.0,0.761,No,Permanente,Unión libre,Secundaria,0
+CL1004,60.0,35589.93,4.6,257380.18,36.0,25.73,Sin historial,3.0,1.0,0.273,No,Permanente,Casado,Secundaria,0
+CL1005,26.0,17006.68,0.2,191633.96,36.0,26.37,Malo,4.0,0.0,0.555,No,Permanente,Divorciado,Universitaria,2
+CL1006,62.0,25037.69,4.2,,24.0,28.7,Bueno,3.0,2.0,0.871,No,Público,Divorciado,Universitaria,2
+CL1007,59.0,12567.11,4.9,180563.31,6.0,23.11,Sin historial,2.0,0.0,1.2,No,Permanente,Soltero,Primaria,2
+CL1008,43.0,17324.46,3.0,45939.83,36.0,,Bueno,1.0,0.0,0.273,Sí,Permanente,Divorciado,Universitaria,0
+CL1009,54.0,7585.73,3.1,129599.56,60.0,16.7,Bueno,1.0,1.0,0.461,No,Temporal,Soltero,Universitaria,1
+CL1010,44.0,5500.0,2.7,15104.93,18.0,24.04,Malo,4.0,0.0,0.459,No,Independiente,Divorciado,Universitaria,2
+CL1011,33.0,31071.53,3.6,354841.09,12.0,21.7,Bueno,3.0,0.0,1.2,No,Temporal,Divorciado,Primaria,2
+CL1012,56.0,10762.02,9.8,120595.51,18.0,29.32,Bueno,1.0,2.0,0.718,No,Independiente,Unión libre,Secundaria,1
+CL1013,32.0,,7.0,209984.75,24.0,23.31,Bueno,1.0,1.0,1.2,No,Temporal,Divorciado,Universitaria,2
+CL1014,35.0,,3.6,37756.36,18.0,32.26,Regular,1.0,1.0,0.674,Sí,,Divorciado,Secundaria,2
+CL1015,44.0,8518.9,2.9,41486.41,24.0,23.08,Regular,1.0,0.0,0.38,,,Unión libre,Primaria,0
+CL1016,58.0,16813.13,6.6,235950.61,36.0,18.13,Bueno,3.0,0.0,0.583,No,Independiente,Soltero,Universitaria,0
+CL1017,38.0,12385.21,4.4,54396.78,24.0,19.12,Bueno,0.0,3.0,0.417,No,Temporal,,Primaria,1
+CL1018,43.0,22774.8,1.7,216613.9,24.0,13.18,,1.0,0.0,0.521,No,Permanente,Divorciado,,0
+CL1019,22.0,23728.26,3.3,325228.3,6.0,26.04,Regular,4.0,0.0,1.2,No,Público,Soltero,Posgrado,2
+CL1020,26.0,22070.42,9.2,,60.0,33.6,Bueno,2.0,0.0,0.274,Sí,Público,Divorciado,Secundaria,0
+CL1021,23.0,21094.26,5.5,113269.15,24.0,32.0,Malo,1.0,0.0,0.605,Sí,Independiente,Soltero,Universitaria,2
+CL1022,24.0,44059.6,2.9,302397.08,,23.38,Regular,1.0,1.0,0.711,No,Público,Unión libre,Secundaria,1
+CL1023,60.0,10284.05,1.1,180007.88,12.0,17.1,Bueno,0.0,1.0,1.2,No,Permanente,Unión libre,Secundaria,2
+CL1024,58.0,17949.4,4.6,164752.69,36.0,34.45,Regular,1.0,0.0,,No,Permanente,Soltero,Primaria,0
+CL1025,57.0,34492.78,4.0,93520.95,48.0,13.48,Bueno,0.0,1.0,0.157,No,Permanente,Casado,Secundaria,0
+CL1026,23.0,37087.04,3.5,204474.14,6.0,22.38,Bueno,0.0,1.0,1.2,Sí,Público,Soltero,Secundaria,2
+CL1027,24.0,8463.82,6.6,63300.58,12.0,34.27,Bueno,0.0,0.0,1.2,No,Independiente,Casado,Universitaria,2
+CL1028,33.0,15579.8,5.6,280309.12,12.0,22.22,Bueno,1.0,0.0,1.2,No,Público,Divorciado,Universitaria,1
+CL1029,46.0,39045.88,,267193.49,36.0,15.06,Regular,0.0,1.0,0.561,No,Independiente,Soltero,Primaria,1
+CL1030,36.0,24464.28,4.0,59260.65,60.0,18.91,Sin historial,4.0,1.0,0.251,No,Independiente,Divorciado,Primaria,0
+CL1031,42.0,20597.41,1.4,210232.52,24.0,27.6,Bueno,0.0,1.0,0.856,Sí,Permanente,Unión libre,,1
+CL1032,28.0,16412.51,,54779.81,24.0,15.95,Bueno,1.0,2.0,0.209,Sí,Permanente,Unión libre,Secundaria,0
+CL1033,53.0,14979.46,1.3,95645.07,48.0,,Regular,3.0,,0.34,Sí,Temporal,Casado,Secundaria,1
+CL1034,35.0,21677.85,1.3,387559.44,36.0,23.39,Bueno,0.0,1.0,0.768,No,Independiente,Divorciado,Secundaria,1
+CL1035,23.0,16102.35,5.0,213746.08,18.0,20.69,Bueno,1.0,0.0,0.795,Sí,Permanente,Casado,Secundaria,0
+CL1036,54.0,,4.7,50793.8,12.0,18.26,Sin historial,3.0,1.0,0.396,No,Público,Unión libre,Secundaria,0
+CL1037,61.0,19317.28,3.8,177313.07,24.0,33.41,Malo,2.0,1.0,0.555,No,Independiente,Soltero,Primaria,2
+CL1038,21.0,12741.08,2.5,60471.72,48.0,22.31,Sin historial,1.0,0.0,0.37,No,Permanente,Divorciado,Universitaria,0
+CL1039,40.0,24790.04,1.2,98344.93,36.0,31.2,Bueno,2.0,0.0,0.444,No,Público,Unión libre,Secundaria,0
+CL1040,58.0,91891.2,2.7,500000.0,36.0,23.45,Bueno,2.0,,0.397,No,Temporal,Soltero,Secundaria,0
+CL1041,52.0,6961.73,4.7,70247.3,48.0,14.39,Bueno,1.0,1.0,0.395,No,Independiente,Unión libre,Secundaria,0
+CL1042,59.0,22108.84,4.6,307000.38,18.0,23.45,Sin historial,0.0,1.0,1.2,Sí,Permanente,Soltero,Secundaria,2
+CL1043,39.0,12178.43,9.0,198227.08,24.0,25.2,Bueno,0.0,2.0,0.908,No,Permanente,Casado,Universitaria,2
+CL1044,37.0,25415.07,8.2,151141.13,6.0,23.9,Bueno,3.0,0.0,1.2,No,,Unión libre,Universitaria,1
+CL1045,52.0,,3.9,318251.52,48.0,33.22,Bueno,1.0,0.0,0.837,No,Temporal,Divorciado,Universitaria,1
+CL1046,27.0,28128.71,2.7,289384.47,36.0,35.68,Regular,0.0,0.0,0.485,No,Independiente,Casado,Secundaria,1
+CL1047,31.0,35314.7,2.1,216880.24,18.0,32.46,Malo,2.0,1.0,0.632,Sí,Público,Soltero,Secundaria,2
+CL1048,48.0,20565.24,1.0,319431.1,12.0,27.15,Regular,4.0,1.0,1.199,No,Público,Casado,Secundaria,2
+CL1049,51.0,34480.69,1.5,88562.92,36.0,26.08,Bueno,0.0,0.0,0.221,Sí,Permanente,Divorciado,Secundaria,0
+CL1050,26.0,5500.0,4.7,60236.83,36.0,28.76,Regular,0.0,0.0,0.789,No,Público,Divorciado,Universitaria,1
+CL1051,43.0,44368.04,5.9,500000.0,36.0,19.48,Bueno,1.0,0.0,0.743,No,,Soltero,Secundaria,0
+CL1052,37.0,22738.4,3.1,147336.71,18.0,33.11,Bueno,2.0,2.0,0.571,Sí,Permanente,Soltero,Secundaria,1
+CL1053,43.0,,,500000.0,60.0,34.28,Bueno,1.0,1.0,0.523,No,Independiente,Divorciado,Secundaria,0
+CL1054,64.0,9457.79,1.5,55276.56,48.0,18.95,Regular,4.0,0.0,0.303,No,Público,Unión libre,Primaria,0
+CL1055,24.0,11714.73,1.0,180851.87,36.0,35.47,Bueno,0.0,2.0,0.967,No,Público,Unión libre,Secundaria,2
+CL1056,65.0,20046.14,15.0,65284.65,36.0,34.07,Sin historial,1.0,2.0,,Sí,Independiente,Soltero,Universitaria,1
+CL1057,41.0,18327.45,1.2,83551.94,60.0,23.04,Bueno,1.0,1.0,0.223,No,Permanente,Casado,Posgrado,0
+CL1058,55.0,21616.53,3.1,175002.09,60.0,35.63,,1.0,0.0,0.294,No,Permanente,Divorciado,Secundaria,0
+CL1059,40.0,33590.86,2.2,500000.0,36.0,15.13,Regular,1.0,1.0,0.526,Sí,Permanente,,Primaria,1
+CL1060,34.0,7006.93,4.9,30223.45,,12.73,Regular,3.0,0.0,0.517,,Temporal,Soltero,Secundaria,1
+CL1061,55.0,31606.77,2.9,500000.0,24.0,21.04,Bueno,1.0,0.0,1.037,Sí,Temporal,Casado,Secundaria,1
+CL1062,51.0,18584.46,5.9,105479.9,48.0,26.7,Regular,2.0,0.0,0.332,No,Permanente,Unión libre,Universitaria,0
+CL1063,27.0,16538.5,6.7,,36.0,21.14,Bueno,0.0,0.0,0.617,No,,,Primaria,0
+CL1064,52.0,8237.17,1.0,62962.87,12.0,36.49,Bueno,2.0,0.0,1.131,No,Temporal,Unión libre,Posgrado,2
+CL1065,54.0,24396.69,2.0,94903.6,12.0,18.62,Regular,1.0,0.0,0.851,No,Independiente,Casado,Universitaria,1
+CL1066,38.0,5500.0,6.2,94099.26,60.0,19.31,,2.0,0.0,0.78,No,Permanente,Casado,Secundaria,1
+CL1067,62.0,26427.03,7.6,,48.0,28.51,Bueno,0.0,2.0,0.625,No,Permanente,Soltero,,1
+CL1068,49.0,8142.62,4.3,106222.92,60.0,12.1,Bueno,4.0,0.0,0.614,No,Independiente,Casado,Universitaria,0
+CL1069,36.0,19052.01,5.2,213464.11,24.0,30.92,Regular,4.0,0.0,0.676,Sí,Independiente,Soltero,Posgrado,1
+CL1070,21.0,17326.34,9.4,173739.09,48.0,21.81,Bueno,3.0,1.0,0.263,No,Permanente,Soltero,Secundaria,0
+CL1071,51.0,35198.97,3.0,417644.3,48.0,37.42,Sin historial,4.0,1.0,0.695,No,Permanente,Unión libre,Posgrado,1
+CL1072,30.0,16768.64,4.3,274560.94,24.0,29.98,Regular,0.0,0.0,0.767,Sí,Público,Casado,Secundaria,1
+CL1073,55.0,12628.98,,166563.59,12.0,13.36,Malo,2.0,,1.2,No,,Unión libre,Secundaria,2
+CL1074,44.0,14001.15,8.6,147287.64,60.0,14.41,Bueno,1.0,0.0,0.445,Sí,Permanente,Soltero,Posgrado,0
+CL1075,42.0,37257.61,3.6,459124.61,6.0,14.29,Malo,3.0,0.0,1.2,No,Temporal,Unión libre,Secundaria,2
+CL1076,28.0,24846.93,2.1,290766.44,36.0,36.77,,1.0,0.0,0.557,,Temporal,Soltero,Secundaria,1
+CL1077,53.0,14964.4,3.6,133631.18,36.0,29.79,Bueno,1.0,1.0,0.584,No,Permanente,Unión libre,Primaria,1
+CL1078,28.0,16244.03,3.8,194867.03,36.0,23.12,Bueno,2.0,1.0,0.597,No,Permanente,Unión libre,Secundaria,0
+CL1079,39.0,7813.27,2.0,71078.23,18.0,17.21,,0.0,0.0,1.118,No,,Casado,Secundaria,1
+CL1080,58.0,22906.75,2.3,323485.23,36.0,34.71,Sin historial,2.0,1.0,,No,Temporal,,Secundaria,1
+CL1081,62.0,7027.79,8.6,123004.6,18.0,17.24,Regular,1.0,0.0,1.2,No,,Divorciado,Secundaria,2
+CL1082,65.0,27973.53,5.3,485560.22,48.0,30.37,Regular,2.0,0.0,0.473,No,Independiente,Soltero,Universitaria,0
+CL1083,64.0,19856.13,3.1,300458.44,18.0,31.85,Regular,3.0,1.0,1.2,Sí,Temporal,Soltero,Primaria,2
+CL1084,46.0,68758.08,1.6,500000.0,36.0,19.66,Regular,2.0,3.0,,Sí,,Casado,Universitaria,1
+CL1085,30.0,10101.62,2.3,141314.71,48.0,25.13,Regular,1.0,1.0,0.559,Sí,,Divorciado,Universitaria,1
+CL1086,58.0,17484.36,0.9,84777.69,12.0,17.8,Malo,0.0,1.0,0.83,No,Permanente,Casado,Universitaria,2
+CL1087,57.0,49740.97,4.4,480711.42,18.0,21.85,Regular,0.0,,0.722,No,Permanente,Casado,,0
+CL1088,65.0,35624.55,2.2,217910.96,48.0,37.09,Regular,0.0,0.0,0.352,No,Público,Unión libre,Universitaria,0
+CL1089,50.0,12614.59,4.7,25934.58,12.0,30.02,Bueno,2.0,2.0,,No,Independiente,Casado,Primaria,1
+CL1090,27.0,20925.17,6.2,365516.71,12.0,34.01,Sin historial,1.0,0.0,1.2,Sí,Independiente,Unión libre,Universitaria,2
+CL1091,43.0,18520.35,4.7,293021.14,24.0,26.06,Bueno,1.0,2.0,0.862,No,Permanente,Casado,Universitaria,2
+CL1092,41.0,21603.31,2.8,220768.07,60.0,18.22,Bueno,1.0,0.0,0.468,No,Independiente,Unión libre,Universitaria,0
+CL1093,58.0,12597.48,1.9,76421.81,36.0,30.53,Malo,4.0,2.0,0.421,No,Temporal,Casado,Primaria,2
+CL1094,38.0,17613.13,1.4,230513.66,24.0,25.01,Bueno,0.0,0.0,0.754,Sí,Independiente,Casado,Universitaria,1
+CL1095,35.0,7681.71,8.1,68803.67,60.0,16.6,Bueno,1.0,0.0,0.31,No,,Casado,Universitaria,0
+CL1096,24.0,19927.26,4.6,295991.4,24.0,22.72,Bueno,1.0,0.0,1.001,No,Independiente,Casado,Secundaria,1
+CL1097,58.0,23695.43,3.0,426335.04,24.0,28.51,Bueno,0.0,1.0,1.2,No,Permanente,Divorciado,Universitaria,2
+CL1098,54.0,16324.88,5.6,123829.47,24.0,31.12,Sin historial,4.0,1.0,0.937,No,Permanente,Casado,Universitaria,2
+CL1099,22.0,7610.23,7.2,44979.87,24.0,18.32,Malo,,2.0,0.578,No,Independiente,Divorciado,Secundaria,2
+CL1100,40.0,,2.2,200043.31,24.0,34.78,Bueno,2.0,1.0,0.622,No,Permanente,Unión libre,Secundaria,1
+CL1101,,22607.0,4.5,78978.46,,21.87,Sin historial,2.0,2.0,0.212,No,Permanente,Unión libre,Secundaria,0
+CL1102,42.0,12409.5,4.5,103057.66,6.0,,Regular,3.0,1.0,1.2,No,Público,Casado,Universitaria,2
+CL1103,62.0,15854.3,9.2,36128.79,36.0,17.07,Malo,2.0,1.0,0.254,No,Permanente,Casado,Secundaria,1
+CL1104,27.0,8104.36,2.9,31042.36,18.0,32.91,Bueno,3.0,1.0,0.416,No,Temporal,Divorciado,Universitaria,1
+CL1105,34.0,10525.44,1.9,66806.36,24.0,21.21,Regular,1.0,0.0,0.714,Sí,Independiente,Soltero,Secundaria,1
+CL1106,29.0,13762.87,4.8,62728.47,12.0,24.57,Bueno,1.0,0.0,0.907,No,Independiente,Unión libre,Universitaria,1
+CL1107,31.0,36357.56,5.9,498627.41,36.0,17.79,Bueno,2.0,1.0,0.596,No,Permanente,Divorciado,Universitaria,0
+CL1108,61.0,13014.24,4.2,48018.34,,29.84,Regular,2.0,1.0,0.35,No,Temporal,Unión libre,Universitaria,1
+CL1109,63.0,26308.4,9.6,417143.51,24.0,32.31,Bueno,2.0,1.0,1.2,No,Temporal,Soltero,Secundaria,2
+CL1110,23.0,13759.05,2.9,76195.31,12.0,20.83,Regular,1.0,2.0,0.987,Sí,Permanente,Unión libre,Secundaria,2
+CL1111,49.0,21202.98,4.3,79245.07,18.0,,Regular,1.0,0.0,0.49,No,,Soltero,Universitaria,1
+CL1112,31.0,17115.82,1.1,36999.38,48.0,12.8,Bueno,1.0,1.0,0.254,Sí,Público,Divorciado,Primaria,0
+CL1113,29.0,29902.79,1.8,401991.58,18.0,15.46,Bueno,0.0,0.0,1.074,No,Permanente,Casado,Secundaria,1
+CL1114,34.0,13785.6,2.2,84173.05,48.0,27.31,Regular,1.0,0.0,0.273,No,Permanente,Casado,Primaria,0
+CL1115,29.0,7790.31,3.3,79087.05,24.0,30.24,Malo,0.0,2.0,0.634,No,Independiente,Divorciado,Secundaria,2
+CL1116,43.0,8651.21,1.3,32752.24,12.0,18.52,Bueno,2.0,1.0,0.775,No,Temporal,Casado,Universitaria,1
+CL1117,65.0,13807.86,5.6,245292.97,36.0,26.41,Sin historial,2.0,0.0,0.661,,Independiente,Soltero,Secundaria,1
+CL1118,47.0,9307.19,2.1,,24.0,20.28,Malo,2.0,0.0,0.407,No,Permanente,Divorciado,Secundaria,1
+CL1119,53.0,23182.26,13.5,199154.5,6.0,26.41,Regular,2.0,0.0,1.2,Sí,Permanente,Unión libre,Secundaria,2
+CL1120,43.0,14319.16,2.1,223756.81,60.0,29.14,Bueno,0.0,0.0,0.435,No,Independiente,Unión libre,Secundaria,0
+CL1121,21.0,68292.8,4.0,404169.85,12.0,37.29,Regular,0.0,1.0,0.833,No,Público,Soltero,Secundaria,1
+CL1122,24.0,7113.74,3.6,44614.17,24.0,23.85,Malo,2.0,0.0,0.663,No,Permanente,Casado,Universitaria,2
+CL1123,33.0,20692.45,1.7,309062.27,24.0,28.85,,3.0,0.0,0.825,Sí,Público,Casado,Universitaria,1
+CL1124,31.0,9948.25,3.3,63404.52,24.0,27.03,Sin historial,2.0,0.0,0.77,No,Permanente,Casado,Posgrado,1
+CL1125,58.0,14103.18,3.3,28854.27,48.0,20.26,Sin historial,2.0,0.0,0.218,No,Permanente,Unión libre,Primaria,0
+CL1126,58.0,19996.38,6.7,176900.37,6.0,18.58,Regular,2.0,0.0,1.2,No,Temporal,Soltero,Secundaria,2
+CL1127,59.0,5500.0,4.9,12103.1,60.0,37.68,Regular,2.0,0.0,0.134,Sí,Permanente,Casado,Secundaria,0
+CL1128,49.0,21073.68,5.5,348910.1,36.0,17.38,Regular,2.0,1.0,0.743,No,Independiente,Divorciado,Universitaria,1
+CL1129,46.0,52687.06,6.6,500000.0,,32.55,Regular,2.0,2.0,0.417,No,Permanente,Unión libre,Universitaria,1
+CL1130,50.0,14416.59,5.6,163314.42,48.0,15.81,Malo,0.0,1.0,0.323,No,Temporal,Casado,Universitaria,2
+CL1131,39.0,21341.75,4.4,111519.87,60.0,32.91,Bueno,0.0,1.0,0.211,No,Permanente,Soltero,Secundaria,0
+CL1132,51.0,32507.72,2.2,429073.91,36.0,16.83,Bueno,1.0,0.0,0.611,No,Independiente,Soltero,Universitaria,0
+CL1133,56.0,16904.78,4.3,216991.01,24.0,,Bueno,2.0,0.0,1.14,Sí,Público,Casado,Posgrado,1
+CL1134,,13440.1,1.9,39882.38,,29.84,Sin historial,3.0,0.0,0.32,No,Permanente,Soltero,Secundaria,0
+CL1135,48.0,5500.0,3.5,88514.49,36.0,14.34,Bueno,1.0,1.0,0.76,No,Temporal,Soltero,Universitaria,1
+CL1136,23.0,26319.65,3.2,296638.61,,30.02,Malo,1.0,2.0,0.591,No,Público,Divorciado,Universitaria,2
+CL1137,53.0,17383.62,3.3,255182.33,36.0,27.69,Bueno,3.0,0.0,0.756,No,Permanente,Divorciado,Secundaria,0
+CL1138,37.0,10599.37,1.3,65786.32,12.0,20.78,Bueno,1.0,0.0,1.03,No,Independiente,Unión libre,Universitaria,1
+CL1139,54.0,19834.03,0.2,78399.26,48.0,18.78,Sin historial,3.0,0.0,0.249,No,Temporal,Divorciado,Universitaria,0
+CL1140,,13420.01,,177670.1,18.0,30.69,Regular,0.0,2.0,1.2,No,Público,Casado,Universitaria,2
+CL1141,60.0,13834.1,7.7,203390.64,60.0,31.28,Bueno,1.0,,0.369,Sí,Permanente,Unión libre,Secundaria,0
+CL1142,36.0,25822.1,4.0,211135.34,12.0,20.51,Bueno,1.0,,0.805,No,Permanente,Divorciado,Secundaria,1
+CL1143,62.0,8861.01,7.3,21081.02,12.0,34.78,Bueno,1.0,0.0,0.579,Sí,Permanente,Soltero,Universitaria,0
+CL1144,59.0,32910.58,1.9,496688.59,48.0,,Bueno,0.0,0.0,0.389,No,Permanente,Casado,Primaria,0
+CL1145,35.0,8576.65,2.7,45434.82,48.0,13.82,Bueno,1.0,1.0,0.22,No,Permanente,Soltero,Primaria,0
+CL1146,42.0,12849.24,14.0,95399.32,36.0,27.6,Regular,1.0,1.0,,Sí,Público,Divorciado,Secundaria,1
+CL1147,44.0,53270.95,2.0,500000.0,60.0,14.78,Bueno,1.0,1.0,0.374,No,Permanente,Divorciado,Primaria,0
+CL1148,55.0,34391.72,5.5,123785.28,18.0,19.19,,3.0,0.0,0.332,Sí,,Unión libre,Universitaria,0
+CL1149,52.0,19520.26,5.4,61526.54,48.0,25.19,Bueno,0.0,3.0,0.206,No,Permanente,Unión libre,Secundaria,1
+CL1150,59.0,11028.46,5.1,26592.49,24.0,19.45,Bueno,,3.0,0.384,No,Permanente,Casado,Primaria,1
+CL1151,37.0,13827.66,5.5,230455.07,36.0,17.59,Sin historial,0.0,1.0,0.822,No,Temporal,Soltero,Secundaria,2
+CL1152,43.0,19260.8,2.0,134481.29,24.0,30.28,Bueno,4.0,1.0,0.583,No,Permanente,Divorciado,Primaria,1
+CL1153,40.0,18885.77,2.9,237404.35,6.0,26.22,Bueno,3.0,1.0,1.2,No,Independiente,Divorciado,Primaria,2
+CL1154,,17598.11,0.3,313734.95,,33.83,Regular,5.0,1.0,0.996,,Independiente,Divorciado,Secundaria,2
+CL1155,34.0,18188.92,9.4,231203.23,36.0,27.11,Sin historial,4.0,0.0,0.929,No,Permanente,Casado,Secundaria,1
+CL1156,47.0,16442.42,5.5,171026.11,12.0,24.57,Malo,1.0,0.0,1.2,Sí,Independiente,Soltero,Secundaria,2
+CL1157,26.0,8370.24,2.2,86504.08,60.0,18.79,Malo,2.0,1.0,0.385,No,Permanente,Unión libre,Universitaria,2
+CL1158,59.0,13925.06,1.9,111827.62,36.0,32.59,Sin historial,1.0,0.0,0.498,No,Permanente,Soltero,Secundaria,0
+CL1159,38.0,30594.31,7.7,354786.14,12.0,17.12,Regular,3.0,2.0,1.168,No,Público,Soltero,Universitaria,2
+CL1160,36.0,8716.23,2.1,151145.2,36.0,18.3,,1.0,0.0,0.78,No,Público,Divorciado,Secundaria,1
+CL1161,47.0,16668.41,2.2,243503.88,,33.88,Bueno,1.0,1.0,1.2,No,Permanente,Divorciado,Universitaria,2
+CL1162,43.0,11785.93,1.6,103570.34,12.0,31.27,Malo,4.0,0.0,1.037,No,Temporal,Casado,Universitaria,2
+CL1163,59.0,19668.4,6.2,143955.33,36.0,27.93,Malo,3.0,0.0,0.372,Sí,Permanente,Unión libre,Secundaria,1
+CL1164,44.0,14939.71,7.2,241074.7,12.0,13.01,Sin historial,4.0,0.0,1.2,No,Temporal,Unión libre,Universitaria,2
+CL1165,44.0,41693.17,3.2,,12.0,15.31,,0.0,,0.986,Sí,Independiente,Soltero,Universitaria,1
+CL1166,25.0,24444.16,7.3,381166.69,36.0,25.0,,1.0,1.0,0.694,No,Permanente,Soltero,Primaria,2
+CL1167,21.0,8991.49,4.8,54679.3,12.0,31.4,Bueno,1.0,0.0,1.024,No,Público,Casado,Universitaria,1
+CL1168,38.0,26761.01,,359937.4,48.0,24.07,Regular,1.0,0.0,0.742,No,Independiente,Divorciado,Universitaria,1
+CL1169,65.0,12081.95,8.9,180015.37,48.0,12.45,Bueno,1.0,1.0,0.514,No,Permanente,Casado,Primaria,0
+CL1170,62.0,13469.43,1.6,129736.8,12.0,16.79,Regular,1.0,0.0,1.2,No,Público,Unión libre,Universitaria,2
+CL1171,49.0,21985.24,3.3,111609.03,36.0,27.31,Regular,3.0,0.0,0.388,No,Independiente,Soltero,Secundaria,0
+CL1172,49.0,14116.01,3.2,219028.02,12.0,30.05,Bueno,1.0,1.0,1.2,Sí,Permanente,Divorciado,Universitaria,2
+CL1173,38.0,30230.2,2.8,238218.01,36.0,12.87,Bueno,2.0,2.0,0.522,Sí,Temporal,Divorciado,Universitaria,1
+CL1174,28.0,12082.89,0.6,86161.69,12.0,13.13,Bueno,3.0,1.0,0.697,Sí,Público,Casado,Posgrado,1
+CL1175,21.0,13162.21,12.3,133731.46,60.0,18.79,Regular,2.0,,0.462,No,Público,Soltero,Universitaria,1
+CL1176,36.0,12894.06,0.7,115548.57,18.0,14.17,Regular,1.0,1.0,1.2,Sí,Permanente,Divorciado,Universitaria,2
+CL1177,35.0,13553.83,9.3,175235.24,36.0,26.09,Regular,1.0,1.0,0.623,No,Independiente,Divorciado,Secundaria,1
+CL1178,29.0,33863.11,1.9,142061.33,12.0,15.22,Bueno,0.0,1.0,0.725,No,Público,Unión libre,Secundaria,0
+CL1179,32.0,26143.71,2.4,234536.12,18.0,28.85,Malo,2.0,2.0,0.614,No,Público,Casado,Universitaria,2
+CL1180,22.0,47381.88,8.7,500000.0,24.0,32.21,Regular,1.0,1.0,0.52,No,Permanente,Unión libre,Secundaria,0
+CL1181,48.0,64391.08,5.1,165936.03,36.0,37.23,Bueno,0.0,2.0,0.179,Sí,Temporal,Casado,Universitaria,0
+CL1182,62.0,10494.76,1.2,97784.02,60.0,36.66,Bueno,5.0,0.0,0.27,No,Público,Unión libre,Primaria,0
+CL1183,52.0,19230.57,1.1,241699.64,6.0,19.11,Bueno,2.0,0.0,1.2,Sí,Permanente,Divorciado,Secundaria,1
+CL1184,41.0,9687.73,4.6,156973.95,6.0,12.76,Bueno,3.0,0.0,1.2,No,Temporal,Casado,Secundaria,2
+CL1185,39.0,12062.33,1.6,138723.79,24.0,20.56,,1.0,0.0,1.12,No,Temporal,Soltero,Secundaria,2
+CL1186,34.0,13081.84,5.3,198736.02,24.0,30.42,Bueno,4.0,1.0,0.919,No,Temporal,Unión libre,Primaria,2
+CL1187,27.0,10343.26,5.6,57540.14,48.0,13.55,Bueno,1.0,1.0,0.323,,Independiente,Divorciado,Secundaria,0
+CL1188,47.0,,2.0,79303.14,60.0,21.35,Bueno,1.0,0.0,0.469,Sí,Permanente,Soltero,Posgrado,0
+CL1189,46.0,17088.65,2.5,291773.6,48.0,19.75,Bueno,4.0,2.0,0.626,No,Independiente,Divorciado,Universitaria,1
+CL1190,21.0,9474.23,4.7,153251.37,12.0,17.7,Malo,4.0,1.0,1.2,No,Permanente,Casado,Universitaria,2
+CL1191,39.0,29398.41,2.0,321243.71,24.0,30.36,Regular,1.0,0.0,0.965,Sí,Independiente,Unión libre,Secundaria,2
+CL1192,33.0,11167.48,4.0,107295.06,36.0,,Bueno,0.0,0.0,0.497,No,Permanente,Unión libre,Secundaria,0
+CL1193,28.0,86750.28,14.6,500000.0,24.0,,Regular,1.0,1.0,0.425,Sí,Permanente,Soltero,Universitaria,0
+CL1194,52.0,14432.89,4.9,42441.86,36.0,35.68,Regular,3.0,1.0,0.17,Sí,Público,Soltero,Primaria,0
+CL1195,44.0,19247.49,2.8,313311.29,18.0,14.68,Bueno,3.0,0.0,1.2,No,Independiente,Divorciado,Secundaria,1
+CL1196,49.0,9073.27,13.0,136919.2,24.0,15.89,Bueno,1.0,1.0,1.2,Sí,Permanente,Unión libre,Universitaria,2
+CL1197,53.0,47281.6,6.5,439719.75,48.0,,Bueno,0.0,0.0,0.477,No,Permanente,Unión libre,Primaria,0
+CL1198,65.0,34243.48,1.6,221590.91,18.0,29.05,Regular,2.0,0.0,0.755,Sí,Temporal,Casado,Universitaria,1
+CL1199,57.0,21781.79,1.9,163074.37,60.0,,Bueno,2.0,0.0,0.311,No,Público,Soltero,Secundaria,0
+CL1200,48.0,8820.07,0.8,35020.7,24.0,13.93,Bueno,1.0,0.0,0.276,No,Permanente,Casado,Secundaria,0

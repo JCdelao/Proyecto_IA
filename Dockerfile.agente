@@ -1,0 +1,26 @@
+# ----------------------------------------------------------------------
+# Imagen del agente (interfaz Gradio que consume la API)
+# ----------------------------------------------------------------------
+FROM python:3.13-slim
+
+# GRADIO_SERVER_NAME=0.0.0.0 permite abrir la interfaz desde fuera del contenedor.
+# API_URL apunta al servicio "api" definido en docker-compose.yml.
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    GRADIO_SERVER_NAME=0.0.0.0 \
+    GRADIO_ANALYTICS_ENABLED=False \
+    API_URL=http://api:8000/predict
+
+WORKDIR /app
+
+COPY requirements-agente.txt .
+RUN pip install --no-cache-dir -r requirements-agente.txt
+
+COPY agente.py .
+
+RUN useradd --create-home appuser
+USER appuser
+
+EXPOSE 7860
+
+CMD ["python", "agente.py"]
